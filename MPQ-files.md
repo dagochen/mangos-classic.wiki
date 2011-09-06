@@ -92,7 +92,7 @@ This is a step-by-step instruction.
 2. Read and Decrypt Hash Table and Block Table
 3. Compute Hashes for the file (Full Path, all Slashes converted to Backslashes) => **Hash0, Hash1, Hash2**
 4. **HashTableOffset** = **Hash0** & (**Header.HashTableEntries** -1)
-5. Starting from HashTableOffset, go through HashTable and compare **Hash1** and **Hash2** to **HashTable.FilePathHashA** and **HashTable.FilePathHashB** respectively until either a match or an empty entry is found. In the latter case the file you are looking for does not exist.
+5. Starting from **HashTableOffset**, go through the Hash Table and compare **Hash1** and **Hash2** to **HashTable.FilePathHashA** and **HashTable.FilePathHashB** respectively until either a match or an empty entry is found. In the latter case the file you are looking for does not exist.
 6. Find the Block Table entry which corresponds to **HashTable.FileBlockIndex**
 7. Go to the file offset specified in **BlockTable.BlockOffset**
 8. Read int32 values until you reach a value that is equal to **BlockTable.BlockSize** => **SectorOffset[0] ... SectorOffset[n]**
