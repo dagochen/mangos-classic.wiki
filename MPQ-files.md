@@ -24,7 +24,7 @@ The physical layout of the files looks like this
 
 In the following the components are discussed in the logical order of processing required to read and extract files from MPQ Archives
 
-### Archive Header
+## Archive Header
 Header size is 32 bytes, maximum archive size is 4 GB.
 
 	00h: char(4) Magic             Indicates that the file is a MPQ archive. Must be ASCII "MPQ" 1Ah.
