@@ -1,6 +1,6 @@
 ## Introduction
 
-dnc.db specifies the day-night cycle. It hasn't changed in any way from 1.0 or even 0.*.
+dnc.db specifies the day-night cycle. It hasn't changed in any way from 1.0 or even 0.*. This looks like info for outdoor lighting with respect to the day-night cycle. The colors for the differnt light types are self-explanatory. The XYZ coordinates specify a directional light source.
 
 ## Header
 8 bytes at the beginning of the file specify the number of rows (including head row) and columns
@@ -102,3 +102,5 @@ Extracted and Formatted for a better overview.
 <tr><td>22.0</td><td>0.0</td><td>0.8</td><td>0.3</td><td>0.3</td><td>0.7</td><td>3700.0</td><td>0.8</td><td>0.0</td><td>0.0</td><td>0.1</td></tr>
 <tr><td>23.0</td><td>0.0</td><td>0.8</td><td>0.3</td><td>0.3</td><td>0.6</td><td>3700.0</td><td>0.8</td><td>0.0</td><td>0.0</td><td>0.1</td></tr>
 </table>
+
+Back to [[Client File Formats]]
