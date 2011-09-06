@@ -6,7 +6,7 @@ All of the game data for WoW are stored in MPQ Archives. The format's capabiliti
 
 The definitive source for information on MPQ Files is <http://wiki.devklog.net/index.php?title=The_MoPaQ_Archive_Format>.
 
-The following summary only includes facts relevant for 1.12.1/1.12.2 Client versions
+The following summary only includes facts relevant for 1.12.X Client versions
 
 ## Technical overview
 
@@ -103,6 +103,6 @@ This is a step-by-step instruction.
 
 ## The Listfile
 
-Each MPQ contains a "(listfile)". This file lists the full archive contents, one file path per line, in clear text. Hashing the file paths provides lookup keys into Hash Table. The file is provided for convenience, as it seems. It is not used by the client.
+Each MPQ in WoW 1.12.X contains a "(listfile)". This file lists the full archive contents, one file path per line, in clear text. Hashing the file paths provides lookup keys into Hash Table. The file is provided for convenience, as it seems. It is not used by the client.
 
 Back to [[Client File Formats]]
