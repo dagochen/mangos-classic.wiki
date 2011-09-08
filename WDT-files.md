@@ -61,3 +61,5 @@ If the MWMO Chunk is not empty, MODF contains placement information for the WMO.
 	3Ah     uint16          Doodad set index
 	3Ch 	uint16 		Name set?
 	3Eh 	uint16 		Padding
+
+Back to [[Client File Formats]]
