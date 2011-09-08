@@ -17,3 +17,6 @@ Each entry is made of a timestamp and a text. The entries are divided by an empt
     The drums of war thunder once again. 
 
 The timestamp is hr:min:sec:msec.
+
+
+Back to [[Client File Formats]]
