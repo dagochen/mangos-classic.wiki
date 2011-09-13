@@ -17,3 +17,6 @@ I think it is possible that this file is used by the client to display the name 
 WowDev Wiki says:
 
 >They are used on parsing WorldMapArea.dbc. The values get copied and then get overwritten with the WorldMapArea-id the areaid they referenced is in. It will hold a zero or the WMA-id depending on if the area and the map that's currently parsed match. This also takes the virtual map id into account.
+
+
+Back to [[Client File Formats]]
