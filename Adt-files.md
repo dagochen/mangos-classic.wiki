@@ -189,20 +189,24 @@ The effectId links to GroundEffectTexture.dbc. It defines the little detaildooda
     0x100     Use alpha map - set for every layer after the first
     0x200     Alpha map is compressed 
 
+***
 ### MCRF Subchunk
 
 A uint32 list of with MCNK.nDoodadRefs + MCNK.nMapObjRefs indices into the file's MDDF and MODF chunks, saying which MCNK subchunk those particular doodads and objects are drawn within. This MCRF list contains duplicates for map doodads that overlap areas.
 As both, WMOs and M2s are referenced here, they get doodad indices first, then WMOs. If you have a doodad and a WMO in the ADT as well as the MCNK, you will have a {0,0} in MCRF with nDoodadRefs and MCNK.nMapObjRefs being 1.
 
+***
 ### MCSH Subchunk - Shadows
 
 Shadow map for static shadows on the terrain. Can be left out with the chunk&1 flag not set.
 The shadow maps work as follows: the shadows are stored per bit as 0 or 1 (off or on) so we have 8 bytes (which equates to 64 values) X 64 bytes (64 values in this case) which ends up as a square 64x64 shadowmap with either white or black. Note that the shadow values come LSB first.
 
+***
 ### MCAL Subchunk - Alpha maps
 
 These are alpha maps for additional texture layers beside the base layer. Each layer contains a 64x64 alpha map. There are 2 alpha values per byte, first 4 bits and second 4 bits. Results in 2048 bytes per layer.
 
+***
 ### MCLQ Subchunk - Liquids
 
 The size of the chunk is in the mapchunk header. The type of liquid is given in the mapchunk flags, also in the header.
@@ -218,6 +222,7 @@ The unknown int values might be color or transparency info, or something entirel
 Followed by 8x8 bytes of flags for every liquid "tile" between the 9x9 vertex grid. The value 0x0F means do not render. (the specific flag for this seems to be 8 but I'm not sure - but it fixes some places where there was extra "water" sticking into the rest of the scenery)
 Finally, 0x54 bytes of additional data, no idea what it's used for.
 
+***
 ### MCSE Subchunk - Sound emitters
 
 This is not well understood. Struct from WoWDev Wiki:
