@@ -8,6 +8,8 @@ WDT files specify exactly which map tiles are present in a world, if any, and ca
 
 All WDT Files in 1.12.X have Version 18.
 
+***
+
 ### MPHD - **M**a**p** **H**ea**d**er
 
 Contains 8 int32 Values.
@@ -27,6 +29,8 @@ Flags values are not well understood. From Wowdev:
 
 The second integer is not ignored but stores something too. This is even less well understood.
 
+***
+
 ### MAIN Chunk
 
 This is the map table data. It contains 64x64 8 byte entries. 
@@ -44,9 +48,13 @@ Flags:
 
 We just need to know the 0x1 flag. The corresponding ADT File is found in World\Maps\\&lt;MAPNAME&gt;\\&lt;MAPNAME&gt;_XX_YY.adt
 
+***
+
 ### MWMO - **M**ap **W**orld **M**ap **O**bject
 
 If there is no terrain in a map (e.g. Deeprun Tram), all entries in the MAIN Chunk are 0. In this, and ONLY in this case, the MWMO Chunk contains exactly one WMO File Name (Zero Terminated).
+
+***
 
 ### MODF Chunk
 
