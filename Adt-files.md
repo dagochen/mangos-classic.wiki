@@ -246,5 +246,6 @@ This is not well understood. Struct from WoWDev Wiki:
     30h    uint16   interSoundGapMin;
     32h    uint16   interSoundGapMax;
 
-
+***
+Back to [[Client File Formats]]
 
