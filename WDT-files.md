@@ -14,9 +14,9 @@ All WDT Files in 1.12.X have Version 18.
 
 Contains 8 int32 Values.
 
-	uint32 flags;
-	uint32 something;
-	uint32 unused[6];
+    00h uint32 flags;
+    04h uint32 something;
+    08h uint32 unused[6];
 
 Flags values are not well understood. From Wowdev:
 
@@ -35,11 +35,8 @@ The second integer is not ignored but stores something too. This is even less we
 
 This is the map table data. It contains 64x64 8 byte entries. 
 
-	struct SMAreaInfo     
-	{
-	  uint32 m_flags;
-	  void* m_area;       // only set during runtime.
-	};
+    00h uint32 m_flags;
+    04h void* m_area;       // only set during runtime.
 
 Flags:
 
@@ -60,14 +57,14 @@ If there is no terrain in a map (e.g. Deeprun Tram), all entries in the MAIN Chu
 
 If the MWMO Chunk is not empty, MODF contains placement information for the WMO.
 
-	00h 	uint32 		ID (index in the MWID list)
-	04h 	uint32 		unique identifier for this instance
-	08h 	3 floats 	Position (X,Y,Z)
-	14h 	3 floats 	Orientation (A,B,C)
-	20h 	6 floats 	Bounding Box
-	38h 	uint16 		Flags
-	3Ah     uint16          Doodad set index
-	3Ch 	uint16 		Name set?
-	3Eh 	uint16 		Padding
+    00h    uint32       ID (index in the MWID list)
+    04h    uint32       unique identifier for this instance
+    08h    float[3]     Position (X,Y,Z)
+    14h    float[3]     Orientation (A,B,C)
+    20h    float[6]     Bounding Box
+    38h    uint16       Flags
+    3Ah    uint16       Doodad set index
+    3Ch    uint16       Name set?
+    3Eh    uint16       Padding
 
 Back to [[Client File Formats]]
