@@ -307,10 +307,9 @@ The size of the chunk is in the mapchunk header. The type of liquid is given in 
 **This information is old and incomplete as well as maybe wrong.**
 The first two floats specify the minimum and maximum liquid height level. After them comes a 9x9 height map for the water with the following format per vertex:
 
-    Offset     Type     Description
-    0x00       int16    ?
-    0x02       int16    ?
-    0x04       float    height value
+    0x00     int16    ?
+    0x02     int16    ?
+    0x04     float    height value
 
 The unknown int values might be color or transparency info, or something entirely different... Most frequently they are 0.
 Followed by 8x8 bytes of flags for every liquid "tile" between the 9x9 vertex grid. The value 0x0F means do not render. (the specific flag for this seems to be 8 but I'm not sure - but it fixes some places where there was extra "water" sticking into the rest of the scenery)
@@ -326,24 +325,24 @@ Finally, 0x54 bytes of additional data, no idea what it's used for.
 
 This is not well understood. Struct from WoWDev Wiki:
 
-    00h    uint32   soundPointID;
-    04h    uint32   soundNameID;        
-    08h    float[3] pos;        
-    0Ch             
-    10h            
-    14h    float    minDistance;             
-    18h    float    maxDistance;    
-    1Ch    float    cutoffDistance;        
-    20h    uint16   startTime;    
-    22h    uint16   endTime;
-    24h    uint16   groupSilenceMin;        
-    26h    uint16   groupSilenceMax;     
-    28h    uint16   playInstancesMin;
-    2Ah    uint16   playInstancesMax;    
-    2Ch    uint16   loopCountMin;
-    2Eh    uint16   loopCountMax;
-    30h    uint16   interSoundGapMin;
-    32h    uint16   interSoundGapMax;
+    00h      uint32          soundPointID;
+    04h      uint32          soundNameID;
+    08h      float[3]        pos;
+    0Ch
+    10h
+    14h      float           minDistance;
+    18h      float           maxDistance;
+    1Ch      float           cutoffDistance;
+    20h      uint16          startTime;
+    22h      uint16          endTime;
+    24h      uint16          groupSilenceMin;
+    26h      uint16          groupSilenceMax;
+    28h      uint16          playInstancesMin;
+    2Ah      uint16          playInstancesMax;
+    2Ch      uint16          loopCountMin;
+    2Eh      uint16          loopCountMax;
+    30h      uint16          interSoundGapMin;
+    32h      uint16          interSoundGapMax;
 
 ***
 Back to [[Client File Formats]]
