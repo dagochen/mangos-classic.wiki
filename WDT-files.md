@@ -88,7 +88,7 @@ If there is no terrain in a map (e.g. Deeprun Tram), all entries in the MAIN Chu
 If the MWMO Chunk is not empty, MODF contains placement information for the WMO.
 
     00h      uint32          ID (index in the MWID list)
-    04h      uint32       unique identifier for this instance
+    04h      uint32          unique identifier for this instance
     08h      float[3]        Position (X,Y,Z)
     14h      float[3]        Orientation (A,B,C)
     20h      float[6]        Bounding Box
