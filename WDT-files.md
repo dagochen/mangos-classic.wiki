@@ -11,7 +11,7 @@ WDT files specify exactly which map tiles are present in a world, if any, and ca
 <tr><th>Length</th><td>4 bytes</tr>
 </table>
 
-This chunks specifies format version. All WDT Files in 1.12.X have Version 18.
+This chunk specifies the format version. All WDT Files in 1.12.X have Version 18.
 
 ***
 
