@@ -63,30 +63,45 @@ The image data are formatted using DXT5 compression.
 
 ## DXT Compression
 
+BLP only uses DXT 1,3 and 5
 From: <http://en.wikipedia.org/wiki/DXTn>
- <math xmlns="http://www.w3.org/1998/Math/MathML">
+
 ### DXT1
 DXT1 (also known as Block Compression 1 or BC1) is the smallest variation of S3TC, storing 16 input pixels in 64 bits of output, consisting of two 16-bit RGB 5:6:5 color values and a 4x4 two bit lookup table.
 
-If the first color value (<math>c_0</math>) is numerically greater than the second color value (<math>c_1</math>), then two other colors are calculated, such that <math>c_2 = {2 \over 3} c_0 + {1 \over 3} c_1</math> and <math>c_3 = {1 \over 3} c_0 + {2 \over 3} c_1</math>.
+If the first color value (c<sub>0</sub>) is numerically greater than the second color value (c<sub>1</sub>), then two other colors are calculated, such that 
 
-Otherwise, if <math>c_0 \le c_1</math>, then <math>c_2 = {1 \over 2} c_0 + {1 \over 2} c_1</math> and <math>c_3</math> is transparent black corresponding to a premultiplied alpha format.
+<pre>c<sub>2</sub> = 2/3 c<sub>0</sub> + 1/3 c<sub>1</sub></pre>
+and 
+<pre>c<sub>3</sub> = 1/3 c<sub>0</sub> + 2/3  c<sub>1</sub></pre>
 
-The lookup table is then consulted to determine the color value for each pixel, with a value of 0 corresponding to <math>c_0</math> and a value of 3 corresponding to <math>c_3</math>. DXT1 does not store alpha data enabling higher compression ratios.
+Otherwise, if c<sub>0</sub> <= c<sub>1</sub>, then 
+<pre> c<sub>2</sub> = 1/2 c<sub>0</sub> + 1/2  c<sub>1</sub></pre>
+and c<sub>3</sub> is transparent black corresponding to a premultiplied alpha format.
 
-== DXT2 and DXT3 ==
-DXT2 and DXT3 (collectively also known as Block Compression 2 or BC2) converts 16 input pixels (corresponding to a 4x4 pixel block) into 128 bits of output, consisting of 64 bits of [[alpha channel]] data (4 bits for each pixel) followed by 64 bits of color data, encoded the same way as DXT1 (with the exception that the 4 color version of the DXT1 algorithm is always used instead of deciding which version to use based on the relative values of <math>c_0</math> and <math>c_1</math>).
+The lookup table is then consulted to determine the color value for each pixel, with a value of 0 corresponding to  c<sub>0</sub>  and a value of 3 corresponding to c<sub>3</sub> . DXT1 does not store alpha data enabling higher compression ratios.
 
+### DXT3 
+DXT3 (also known as Block Compression 2 or BC2) converts 16 input pixels (corresponding to a 4x4 pixel block) into 128 bits of output, consisting of 64 bits of [[alpha channel]] data (4 bits for each pixel) followed by 64 bits of color data, encoded the same way as DXT1 (with the exception that the 4 color version of the DXT1 algorithm is always used instead of deciding which version to use based on the relative values of c<sub>0</sub> and c<sub>1</sub> ).
 
-In DXT2, the color data is interpreted as being premultiplied by alpha, in DXT3 it is interpreted as not having been premultiplied by alpha. Typically DXT2/3 are well suited to images with sharp alpha transitions, between translucent and opaque areas.
-<br style="clear:both;" />
+In DXT3, the color data is interpreted as not having been premultiplied by alpha. Typically DXT2/3 are well suited to images with sharp alpha transitions, between translucent and opaque areas.
 
-== DXT4 and DXT5 ==
-DXT4 and DXT5 (collectively also known as Block Compression 3 or BC3) converts 16 input pixels into 128 bits of output, consisting of 64 bits of alpha channel data (two 8 bit alpha values and a 4x4 3 bit lookup table) followed by 64 bits of color data (encoded the same way as DXT2 and DXT3).
+### DXT4 and DXT5 
+DXT5 (also known as Block Compression 3 or BC3) converts 16 input pixels into 128 bits of output, consisting of 64 bits of alpha channel data (two 8 bit alpha values and a 4x4 3 bit lookup table) followed by 64 bits of color data (encoded the same way as DXT2 and DXT3).
 
-If <math>\alpha_0 > \alpha_1</math>, then six other alpha values are calculated, such that <math>\alpha_2 = {{6\alpha_0 + 1\alpha_1} \over 7}</math>, <math>\alpha_3 = {{5\alpha_0 + 2\alpha_1} \over 7}</math>, <math>\alpha_4 = {{4\alpha_0 + 3\alpha_1} \over 7}</math>, <math>\alpha_5 = {{3\alpha_0 + 4\alpha_1} \over 7}</math>, <math>\alpha_6 = {{2\alpha_0 + 5\alpha_1} \over 7}</math>, and <math>\alpha_7 = {{1\alpha_0 + 6\alpha_1} \over 7}</math>.
+If &alpha;<sub>0</sub> > &alpha;<sub>1</sub>, then six other alpha values are calculated, such that <pre>&alpha;<sub>2</sub> = (6&alpha;<sub>0</sub> + 1&alpha;<sub>1</sub>) / 7, 
+&alpha;<sub>3</sub> = (5&alpha;<sub>0</sub> + 2&alpha;<sub>1</sub>) / 7,
+&alpha;<sub>4</sub> = (4&alpha;<sub>0</sub> + 3&alpha;<sub>1</sub>) / 7, 
+&alpha;<sub>5</sub> = (3&alpha;<sub>0</sub> + 4&alpha;<sub>1</sub>) / 7, 
+&alpha;<sub>6</sub> = (2&alpha;<sub>0</sub> + 5&alpha;<sub>1</sub>) / 7, 
+&alpha;<sub>7</sub> = (1&alpha;<sub>0</sub> + 6&alpha;<sub>1</sub>) / 7</pre>
 
-Otherwise, if <math>\alpha_0 \le \alpha_1</math>, four other alpha values are calculated such that <math>\alpha_2 = {{4\alpha_0 + 1\alpha_1} \over 5}</math>, <math>\alpha_3 = {{3\alpha_0 + 2\alpha_1} \over 5}</math>, <math>\alpha_4 = {{2\alpha_0 + 3\alpha_1} \over 5}</math>, and <math>\alpha_5 = {{1\alpha_0 + 4\alpha_1} \over 5}</math> with <math>\alpha_6 = 0</math> and <math>\alpha_7 = 255</math>.
+Otherwise, if &alpha;<sub>0</sub> <= &alpha;<sub>1</sub>, four other alpha values are calculated such that 
+<pre>&alpha;<sub>2</sub> = (4&alpha;<sub>0</sub> + 1&alpha;<sub>1</sub>) / 5, 
+&alpha;<sub>3</sub> = (3&alpha;<sub>0</sub> + 2&alpha;<sub>1</sub>) / 5, 
+&alpha;<sub>4</sub> = (2&alpha;<sub>0</sub> + 3&alpha;<sub>1</sub>) / 5, 
+&alpha;<sub>5</sub> = (1&alpha;<sub>0</sub> + 4&alpha;<sub>1</sub>) / 5,
+&alpha;<sub>6</sub> = 0,
+&alpha;<sub>7</sub> = 255</pre>
 
-The lookup table is then consulted to determine the alpha value for each pixel, with a value of 0 corresponding to <math>\alpha_0</math> and a value of 7 corresponding to <math>\alpha_7</math>. DXT4's color data is premultiplied by alpha, whereas DXT5's is not. Because DXT4/5 use an interpolated alpha scheme, they generally produce superior results for alpha (transparency) gradients than DXT2/3.
-<br style="clear:both;" />
+The lookup table is then consulted to determine the alpha value for each pixel, with a value of 0 corresponding to &alpha;<sub>0</sub> and a value of 7 corresponding to &alpha;<sub>7</sub>. DXT5's color data is not premultiplied by alpha. Because DXT4/5 use an interpolated alpha scheme, they generally produce superior results for alpha (transparency) gradients than DXT2/3.
