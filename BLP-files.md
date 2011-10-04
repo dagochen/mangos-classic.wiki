@@ -73,10 +73,10 @@ If the first color value (c<sub>0</sub>) is numerically greater than the second 
 
 <pre>c<sub>2</sub> = 2/3 c<sub>0</sub> + 1/3 c<sub>1</sub></pre>
 and 
-<pre>c<sub>3</sub> = 1/3 c<sub>0</sub> + 2/3  c<sub>1</sub></pre>
+<pre>c<sub>3</sub> = 1/3 c<sub>0</sub> + 2/3 c<sub>1</sub></pre>
 
 Otherwise, if c<sub>0</sub> <= c<sub>1</sub>, then 
-<pre> c<sub>2</sub> = 1/2 c<sub>0</sub> + 1/2  c<sub>1</sub></pre>
+<pre> c<sub>2</sub> = 1/2 c<sub>0</sub> + 1/2 c<sub>1</sub></pre>
 and c<sub>3</sub> is transparent black corresponding to a premultiplied alpha format.
 
 The lookup table is then consulted to determine the color value for each pixel, with a value of 0 corresponding to  c<sub>0</sub>  and a value of 3 corresponding to c<sub>3</sub> . DXT1 does not store alpha data enabling higher compression ratios.
