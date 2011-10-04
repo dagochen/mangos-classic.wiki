@@ -63,7 +63,7 @@ The image data are formatted using DXT5 compression.
 
 ## DXT Compression
 
-BLP only uses DXT 1,3 and 5
+BLP only uses DXT 1,3 and 5.
 From: <http://en.wikipedia.org/wiki/DXTn>
 
 ### DXT1
@@ -86,7 +86,7 @@ DXT3 (also known as Block Compression 2 or BC2) converts 16 input pixels (corres
 
 In DXT3, the color data is interpreted as not having been premultiplied by alpha. Typically DXT2/3 are well suited to images with sharp alpha transitions, between translucent and opaque areas.
 
-### DXT4 and DXT5 
+### DXT5 
 DXT5 (also known as Block Compression 3 or BC3) converts 16 input pixels into 128 bits of output, consisting of 64 bits of alpha channel data (two 8 bit alpha values and a 4x4 3 bit lookup table) followed by 64 bits of color data (encoded the same way as DXT2 and DXT3).
 
 If &alpha;<sub>0</sub> > &alpha;<sub>1</sub>, then six other alpha values are calculated, such that <pre>&alpha;<sub>2</sub> = (6&alpha;<sub>0</sub> + 1&alpha;<sub>1</sub>) / 7, 
