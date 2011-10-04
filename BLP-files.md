@@ -37,7 +37,7 @@ This is the same as Type 1 Encoding 1 AlphaDepth 0 except that immediately follo
 
 **Type 1 Compression 1 AlphaDepth 8 (uncompressed paletted image with 8-bit alpha)**
 
-This is the same as Type 1 Encoding 1 AlphaDepth 0 except that immediately following the index array is a second image array containing the actual 8-bit alpha values for each pixel. This second array starts at BLP2Header.Offset[0] + BLP2Header.Width * BLP2Header.Height.
+This is the same as Type 1 Encoding 1 AlphaDepth 0 except that immediately following the index array is a second image array containing the actual 8-bit alpha values for each pixel. This second array starts at **BLP2Header.Offset[0] + BLP2Header.Width * BLP2Header.Height**.
 
 ***
 **Type 1 Compression 2 AlphaDepth 0 (DXT1 no alpha)**
@@ -82,7 +82,7 @@ and c<sub>3</sub> is transparent black corresponding to a premultiplied alpha fo
 The lookup table is then consulted to determine the color value for each pixel, with a value of 0 corresponding to  c<sub>0</sub>  and a value of 3 corresponding to c<sub>3</sub> . DXT1 does not store alpha data enabling higher compression ratios.
 
 ### DXT3 
-DXT3 (also known as Block Compression 2 or BC2) converts 16 input pixels (corresponding to a 4x4 pixel block) into 128 bits of output, consisting of 64 bits of [[alpha channel]] data (4 bits for each pixel) followed by 64 bits of color data, encoded the same way as DXT1 (with the exception that the 4 color version of the DXT1 algorithm is always used instead of deciding which version to use based on the relative values of c<sub>0</sub> and c<sub>1</sub> ).
+DXT3 (also known as Block Compression 2 or BC2) converts 16 input pixels (corresponding to a 4x4 pixel block) into 128 bits of output, consisting of 64 bits of alpha channel data (4 bits for each pixel) followed by 64 bits of color data, encoded the same way as DXT1 (with the exception that the 4 color version of the DXT1 algorithm is always used instead of deciding which version to use based on the relative values of c<sub>0</sub> and c<sub>1</sub> ).
 
 In DXT3, the color data is interpreted as not having been premultiplied by alpha. Typically DXT2/3 are well suited to images with sharp alpha transitions, between translucent and opaque areas.
 
