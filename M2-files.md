@@ -142,7 +142,7 @@ nIndex uint16 values - referencing vertices from the global Vertex list.
 
 ### Properties
 
-4 bytes per Vertex. Unknown use.
+4 bytes per Vertex. Those are indices into the BoneLookupTable for each Vertex.
 
 ### Submeshes
 
