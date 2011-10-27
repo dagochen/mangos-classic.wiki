@@ -98,7 +98,7 @@ The file format is identified by the magic string "MD20". Pairs of uint32 are gi
 <tr><th>Element size</th><td>48 bytes</td></tr>
 </table>
 
-Vertices are global for all submeshes and LOD levels.
+Vertices are global for all submeshes and views.
 
     Offset   Type            Description
     --------------------------------------------------------------------
@@ -116,7 +116,7 @@ Vertices are global for all submeshes and LOD levels.
 <tr><th>Element size</th><td>44 bytes</td></tr>
 </table>
 
-It is not clear what Views are for.
+It is not clear what Views are for. But there are always 4 of them.
 
     Offset   Type            Description
     --------------------------------------------------------------------
