@@ -109,3 +109,80 @@ Vertices are global for all submeshes and LOD levels.
     0x20     float[2]        Texture coordinates (U, V)
     0x28     float[2]        unknown, mostly 0.0f
 
+## Views
+
+<table>
+<tr><th>Position</th><td>header.ofsViews</td></tr>
+<tr><th>Element size</th><td>44 bytes</td></tr>
+</table>
+
+It is not clear what Views are for.
+
+    Offset   Type            Description
+    --------------------------------------------------------------------
+    0x00     uint32          nIndex - number of elements in the index list
+    0x04     uint32          ofsIndex - offset to the index list
+    0x08     uint32          nTriangle - number of elements in the triangle list (this is 3* the number of triangles to be drawn)
+    0x0C     uint32          ofsTriangle - offset to the triangle list
+    0x10     uint32          nProps - number of elements in the vertex property list
+    0x14     uint32          ofsProps - offset to the vertex property list
+    0x18     uint32          nSubmesh - number of elements in the submesh list
+    0x1C     uint32          ofsSubmesh - offset to the submesh list
+    0x20     uint32          nTexture - number of elements in the texture list
+    0x24     uint32          ofsTexture - offset to the texture list
+    0x28     uint32          LOD distance or something?
+
+### Indices
+
+nIndex uint16 values - referencing vertices from the global Vertex list.
+
+### Triangles
+
+3 uint16 values per triangle - referencing the Index list
+
+### Properties
+
+4 bytes per Vertex. Unknown use.
+
+### Submeshes
+
+32 bytes per Submesh definition.
+
+    Offset   Type            Description
+    --------------------------------------------------------------------
+    0x00     uint32          Mesh part ID
+    0x04     uint16          ofsVertex - Starting vertex number, offset into the Vertex array
+    0x06     uint16          nVertex - Number of vertices
+    0x08     uint16          ofsTriangle - Starting triangle index
+    0x0A     uint16          nTriangle - Number of triangle indices
+    0x0C     uint16          nBoneLookup - Number of elements in the bone lookup table
+    0x0E     uint16          ofsBoneLookup - Starting index in the bone lookup table
+    0x10     uint16          unknown 
+    0x12     uint16          unsure - maybe root bone?
+    0x14     float[3]        Vector (3d) - mass center?
+
+**Mesh part ID**
+
+These IDs are referenced for Geosets and such. For character models, each hairstyle/thick armor/etc is present in the mesh, so to render a character with a specific set of looks, some of the submeshes should be omitted based on this ID.The submeshes are sorted into groups. Groups are like this for character models. They can be different for other models. 
+
+    00**: Hairstyles
+    01**: Facial1
+    02**: Facial2
+    03**: Facial3
+    04**: Braces
+    05**: Boots
+    06**: Unknown
+    07**: Ears
+    08**: Wristbands
+    09**: Kneepads?
+    10**:
+    11**: Related to pants
+    12**: Tabard
+    13**: Trousers / kilts
+    14**:
+    15**: Cape
+    16**:
+    17**: Eyeglows (including the deathknight ones)
+    18**: Belt / bellypack
+
+These are referenced in CreatureDisplayInfo.dbc->creatureGeosetData. 
