@@ -21,6 +21,7 @@ TBC(cleaned)_COMMIT 8216c15  by stfx (commiter Schmoozerd) " Fix lava/slime liqu
 
 Xfurry: not sure if actually needed
 "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de6c8dd: de6c8dd * Schmoozerd (committer stfx)[s1445] Fix sent level in trainer spell list - this fixes problems especially with druid trainers
+Update: backported by cala: https://github.com/cmangos/mangos-classic/commit/be46a2d299e84ecdd549c9b0538ce4622b53e4f4
 
 Xfurry: what to do with copyrights?
 "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/fbd9f10: fbd9f10 * Schmoozerd (committer Salja)[s1455] Update Copyright notice to year 2012
@@ -29,118 +30,6 @@ Xfurry: not sure if this is required
 "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/aace559: aace559 * virusav (committer Salja)[s1457] Remove check for quest_template if QuestSort and SkillId match
 
 ***
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/aace559: aace559 * virusav (committer Salja)<pre><code>[s1457] Remove check for quest_template if QuestSort and SkillId match
-  95.6% src/game/
-   4.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a7f7eb7: a7f7eb7 * darkstalker (committer Salja)<pre><code>[s1458] Add group looting rules for gameobjects (chests)
-  99.4% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/c369084: c369084 * Schmoozerd (committer Salja)<pre><code>[s1459] Ensure that db saved values and values in memory are in sync
-  96.4% src/game/
-   3.5% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/036849e: 036849e * C:/Program Files (x86)/git/dev/rsa (committer Salja)<pre><code>[s1460] Improve a few functions related to Angle calculation
-  91.6% src/game/
-   8.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/d236d10: d236d10 * Schmoozerd (committer Salja)<pre><code>[s1461] Inform AI function of original caster in some cases
-  96.9% src/game/
-   3.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/12dc561: 12dc561 * faramir118 (committer Salja)<pre><code>[s1462] Fix some combat behaviour of NPC-Pets
-  96.8% src/game/
-   3.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/0e77cd8: 0e77cd8 * Xfurry (committer Salja)<pre><code>[s1463] Implement spells 32300, 32301
-  92.1% src/game/
-   7.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/e621b9f: e621b9f * Schmoozerd (committer Salja)<pre><code>[s1464] Fix missing cast from changes of 11880
-  79.5% src/game/
-  20.4% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/25a366f: 25a366f * rsa (committer Salja)<pre><code>[s1465] Fix spell targeting for pet spells with target-type (0,0)
-  91.6% src/game/
-   8.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/e1438b4: e1438b4 * Schmoozerd (committer Salja)<pre><code>[s1466] Implement FLAG_DESPAWN_ON_EVADE for creature_linking.
-  88.0% src/game/
-  11.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ccd4471: ccd4471 * pasdVn (committer Salja)<pre><code>[s1467] Improve handling of target mode TARGET_RANDOM_NEARBY_DEST
-  97.2% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/20a68ea: 20a68ea * Schmoozerd (committer Salja)<pre><code>[s1468] Fix faction check for EventAI command ACTION_T_SET_FACTION to also check for faction template.
-  69.2% src/game/
-  30.7% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/dee644a: dee644a * DaC (committer Salja)<pre><code>[s1469] Fix battleground kick for inactive players. Close pull request #29
-  82.8% src/game/
-  17.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/87fb95c: 87fb95c * Salja (committer Salja)<pre><code>[s1470] Edit src/game/SpellAuras.cpp - Fix spell name comment
-  17.6% src/game/
-  82.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a2192c3: a2192c3 * NeatElves (committer Salja)<pre><code>[s1471] Implement GOSSIP_OPTION_MAILBOX
-  98.6% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/09c3b70: 09c3b70 * Schmoozerd (committer Salja)<pre><code>[s1472] Reorder caster/target selection for normal case in Aura::TriggerSpell
-  98.1% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ebee568: ebee568 * Klark20 (committer Salja)<pre><code>[s1473] Enable gossip_menu_option scripts for all gossip options
-  95.0% src/game/
-   4.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/9604fe3: 9604fe3 * Salja (committer Salja)<pre><code>[s1474] fix typo in comment
-  69.7% src/game/
-  30.2% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/64e1294: 64e1294 * Salja (committer Salja)<pre><code>[s1475] Revert "[s1470] Edit src/game/SpellAuras.cpp - Fix spell name comment"
-  17.6% src/game/
-  82.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/441296b: 441296b * Salja (committer Salja)<pre><code>[s1476] Revert "[s1469] Fix battleground kick for inactive players. Close pull request #29"
-  82.8% src/game/
-  17.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/f6b46ff: f6b46ff * Schmoozerd (committer Salja)<pre><code>[s1477] Fix caster of triggered spell of 44883 - seems to be unique combination
-  84.2% src/game/
-  15.7% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b6fe270: b6fe270 * stfx (committer stfx)<pre><code>[s1478] Revert "[s1471] Implement GOSSIP_OPTION_MAILBOX"
-  83.9% src/game/
-  16.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/056ab8a: 056ab8a * Quriq14 (committer Salja)<pre><code>[s1479] Prevent EVENT_T_TIMER_OCC to expire while evading
-  52.5% doc/
-  39.2% src/game/
-   8.2% src/shared/
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/cd4edd4: cd4edd4 * faramir118 (committer Salja)<pre><code>[s1480] Import Recast Navigation
