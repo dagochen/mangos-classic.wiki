@@ -19,33 +19,9 @@ TBC(cleaned)_COMMIT 6605f7a  by VladimirMangos (commiter TheLuda) " [s1327] More
 TBC(cleaned)_COMMIT 8216c15  by stfx (commiter Schmoozerd) " Fix lava/slime liquid extraction from WMO data. Re-extraction of vmaps required for it to work "
   97.0% contrib/vmap_extract_assembler_bin/
 
+Xfurry: not sure if actually needed
+* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de6c8dd: de6c8dd * Schmoozerd (committer stfx)[s1445] Fix sent level in trainer spell list - this fixes problems especially with druid trainers
 ***
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/59ad249: 59ad249 * Schmoozerd (committer stfx)<pre><code>[s1441] Add support for db scripts assigned to gossip menus
-   8.7% sql/updates/
-   6.5% sql/
-  80.8% src/game/
-   3.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/f05ffce: f05ffce * Schmoozerd (committer stfx)<pre><code>[s1442] Add new flag_extra NO_TALKTO_CREDIT
-  81.0% src/game/
-  18.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/635f9db: 635f9db * Schmoozerd (committer stfx)<pre><code>[s1443] Comment structure of script storage
-  80.4% src/game/
-  19.5% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/bce49b7: bce49b7 * mns (committer stfx)<pre><code>[s1444] Update forgotten comment in mangosd.conf.dist.in
-  73.0% src/mangosd/
-  26.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de6c8dd: de6c8dd * Schmoozerd (committer stfx)<pre><code>[s1445] Fix sent level in trainer spell list - this fixes problems especially with druid trainers
-  97.1% src/game/
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/3e936d4: 3e936d4 * Schmoozerd (committer stfx)<pre><code>[s1446] Enable script command MOVE_TO to also change the orientation
@@ -2268,4 +2244,3 @@ TBC(cleaned)_COMMIT 8216c15  by stfx (commiter Schmoozerd) " Fix lava/slime liqu
    4.5% src/shared/
 
 </code></pre>FILE LAST UPDATED BASED ON... "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/d9ee331: d9ee331 * Schmoozerd (committer Xfurry)
-
