@@ -20,7 +20,8 @@ TBC(cleaned)_COMMIT 8216c15  by stfx (commiter Schmoozerd) " Fix lava/slime liqu
   97.0% contrib/vmap_extract_assembler_bin/
 
 Xfurry: not sure if actually needed
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de6c8dd: de6c8dd * Schmoozerd (committer stfx)[s1445] Fix sent level in trainer spell list - this fixes problems especially with druid trainers
+"tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de6c8dd: de6c8dd * Schmoozerd (committer stfx)[s1445] Fix sent level in trainer spell list - this fixes problems especially with druid trainers
+
 ***
 
 </code></pre>
