@@ -22,62 +22,10 @@ TBC(cleaned)_COMMIT 8216c15  by stfx (commiter Schmoozerd) " Fix lava/slime liqu
 Xfurry: not sure if actually needed
 "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de6c8dd: de6c8dd * Schmoozerd (committer stfx)[s1445] Fix sent level in trainer spell list - this fixes problems especially with druid trainers
 
+Xfurry: what to do with copyrights?
+"tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/fbd9f10: fbd9f10 * Schmoozerd (committer Salja)<pre><code>[s1455] Update Copyright notice to year 2012
+
 ***
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/3e936d4: 3e936d4 * Schmoozerd (committer stfx)<pre><code>[s1446] Enable script command MOVE_TO to also change the orientation
-  26.0% doc/
-  67.9% src/game/
-   6.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/dcd774b: dcd774b * evil-at-wow (committer stfx)<pre><code>[s1447] Do not log item moves in guild bank log
-  95.1% src/game/
-   4.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/e1a06b0: e1a06b0 * Schmoozerd (committer stfx)<pre><code>[s1448] Fix vendor items sold by vendor_template
-  51.3% src/game/
-  48.6% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/2743102: 2743102 * Reamer (committer stfx)<pre><code>[s1449] Do not overwrite channel spells with other channel spells
-  75.1% src/game/
-  24.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/f89ce8c: f89ce8c * Vinolentus (committer stfx)<pre><code>[s1450] Fix possible SQL injection for .tele add command
-  92.2% src/game/
-   7.7% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/e1a7a80: e1a7a80 * Funkybit (committer stfx)<pre><code>[s1451] Fix spell 32770 not increasing healing if not casted onto self.
-  97.0% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/8037960: 8037960 * stfx (committer stfx)<pre><code>[s1452] Revert "[s1434] Totem/Relic swapping should not trigger GCD"
-  84.6% src/game/
-  15.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a3e8279: a3e8279 * VladimirMangos (committer stfx)<pre><code>[s1453] Remove one obsolete variable and fix a comment
-  78.7% src/game/
-  21.2% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/2889912: 2889912 * Klark20 (committer stfx)<pre><code>[s1454] Fix SCRIPT_COMMAND_SET_FACTION to check for expected Faction Templates and not factions
-  91.3% src/game/
-   8.6% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/fbd9f10: fbd9f10 * Schmoozerd (committer Salja)<pre><code>[s1455] Update Copyright notice to year 2012
-   3.2% contrib/vmap_extractor_v3/vmapextract/
-   6.5% src/framework/
-   3.6% src/game/vmap/
-  59.2% src/game/
-   6.2% src/shared/Database/
-   6.8% src/shared/
-   7.9% src/
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/7ed6816: 7ed6816 * virusav (committer Salja)<pre><code>[s1456] Fix table layout for `creature_linking_template`
