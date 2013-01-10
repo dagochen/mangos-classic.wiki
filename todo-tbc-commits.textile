@@ -29,9 +29,9 @@ Xfurry: what to do with copyrights?
 Xfurry: not sure if this is required
 "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/aace559: aace559 * virusav (committer Salja)[s1457] Remove check for quest_template if QuestSort and SkillId match
 
-
 Xfurry: this commit is needed but the values may not be correct
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/cf903b1: cf903b1 * Velvet (committer Nighoo)fix healing stream and mana spring totem, closes #20
+"tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/cf903b1: cf903b1 * Velvet (committer Nighoo)fix healing stream and mana spring totem, closes #20
+
 ***
 
 </code></pre>
