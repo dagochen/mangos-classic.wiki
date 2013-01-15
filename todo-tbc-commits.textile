@@ -286,10 +286,6 @@ Xfurry: this commit is needed but the values may not be correct
    7.7% src/shared/
 
 </code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/379a926: 379a926 * Schmoozerd (committer Salja)<pre><code>[s1598] Replace std containers of ObjectGuids with some predefined types
-  99.2% src/game/
-
-</code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/217d93c: 217d93c * Reamer (committer Salja)<pre><code>[s1599] Add some VMap LoS checking functions to Map scope
   97.2% src/game/
 
@@ -297,11 +293,6 @@ Xfurry: this commit is needed but the values may not be correct
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/7c71431: 7c71431 * Xfurry (committer Salja)<pre><code>[s1600] Implement spell 35865
   90.9% src/game/
    9.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/bdec095: bdec095 * Reamer (committer Salja)<pre><code>[s1601] Support Random Movement around a point
-   6.6% doc/
-  91.6% src/game/
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/cb1afb0: cb1afb0 * Schmoozerd (committer Salja)<pre><code>[s1602] Change way location targeting is handled
