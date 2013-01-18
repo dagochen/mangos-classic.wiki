@@ -1,6 +1,4 @@
-bq. stfx: many of those commits also exist in master/tbc and should be backported from there due to (mostly) correct authorship. Ofc there are also some classic-only related commits but all others which dont exist on master but would theoretically fit there need to be added on master first (if proper) ;)
-
-@stfx: this page will suffer a cleanup soon - didn't have time for it yet
+bq. stfx: Tthere are some classic-only related commits but all others which dont exist on master but would theoretically fit there need to be added on master first (if proper) ;)
 
 ***
 
@@ -17,6 +15,8 @@ bq. stfx: many of those commits also exist in master/tbc and should be backporte
   80.8% src/game/
   19.1% src/shared/
 
+bq. stfx: Correct fix, but shouldnt Deep Wounds code be in UnitAuraProcHandler.cpp as it is on master/tbc?
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/5646d44 5646d44 * TheLuda (committer TheLuda)<pre><code>- Removed outdated file from old autoconf based build system.
  100.0% contrib/
@@ -27,17 +27,8 @@ bq. stfx: many of those commits also exist in master/tbc and should be backporte
    4.1% src/shared/
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/0558923 0558923 * Oniryck (committer TheLuda)<pre><code>[z1776] Fix unlearning talents of hunter pets
-  70.6% src/game/
-  29.3% src/shared/
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/1fa35f3 1fa35f3 * TheLuda (committer TheLuda)<pre><code>Use the internal rank number for battleground statistics.
  100.0% src/game/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/6379e67 6379e67 * Salja (committer TheLuda)<pre><code>[z1793] Fixed work EffectSummonChangeItem, for example, for item. 17223 Also * Move item comvert code from spell effect to new function. * Some code style cleanups.
-  99.4% src/game/
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
@@ -104,8 +95,6 @@ bq. stfx: not sure whats this about, should theoretically also apply to TBC but 
   30.2% src/shared/
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/023b81d 023b81d * TheLuda (committer TheLuda)<pre><code>Merge pull request #14 from stfx/patch-1
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/a623e41 a623e41 * Sidsukana (committer Sidsukana)<pre><code>[z1808] Fix talent Heart of the Wild. Actually for 1.12.x.
   66.2% src/game/
   33.7% src/shared/
@@ -118,18 +107,10 @@ bq. stfx: not sure whats this about, should theoretically also apply to TBC but 
   24.8% src/shared/
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/b88568a b88568a * Sidsukana (committer TheLuda)<pre><code>[z1823] Fix talent Heart of the Wild. Actually for 1.12.x.
- 100.0% src/shared/
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/621a2de 621a2de * Sidsukana (committer TheLuda)<pre><code>[z1824] Fix item 23197.
   40.2% sql/updates/
   23.9% sql/
   35.8% src/shared/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/2681c33 2681c33 * Cala Haryon (committer Cala Haryon)<pre><code>Restore spellmod charges used by fail spell cast
- 100.0% src/game/
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/f026561 f026561 * Cala Haryon (committer Cala Haryon)<pre><code>Modify the mana regeneration rate to be correct for 1.12 and below.
@@ -140,10 +121,6 @@ bq. stfx: not sure whats this about, should theoretically also apply to TBC but 
  100.0% src/game/
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/223f292 223f292 * Cala Haryon (committer Cala Haryon)<pre><code>Remove Stealth when looting.
- 100.0% src/game/
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/49daa44 49daa44 * TheLuda (committer TheLuda)<pre><code>[z1838] Dropped TBCisms.
   97.4% src/game/
 
@@ -151,10 +128,6 @@ bq. stfx: not sure whats this about, should theoretically also apply to TBC but 
 * "zero":http://github.com/mangos-zero/server/commit/a132132 a132132 * TheLuda (committer TheLuda)<pre><code>- Removed SkillDiscovery and SkillExtraItem from Windows build.
   69.1% win/VC100/
   30.8% win/VC90/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/952c2a7 952c2a7 * Cala Haryon (committer Cala Haryon)<pre><code>Improve interaction checks related to quests
- 100.0% src/game/
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/06f5bb3 06f5bb3 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Enrage Armor. Thanks to Salja
@@ -170,10 +143,6 @@ bq. stfx: not sure whats this about, should theoretically also apply to TBC but 
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/65baeed 65baeed * Cala Haryon (committer Cala Haryon)<pre><code>Lower Stealth Detection of Creatures. Thanks Zataron & Salja
- 100.0% src/game/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/5bafdad 5bafdad * Cala Haryon (committer Cala Haryon)<pre><code>50% Chance for Rare Mobs to be Spawned on Server Start. Thanks Zataron & Salja
  100.0% src/game/
 
 </code></pre>
