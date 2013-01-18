@@ -1,5 +1,7 @@
 bq. stfx: many of those commits also exist in master/tbc and should be backported from there due to (mostly) correct authorship. Ofc there are also some classic-only related commits but all others which dont exist on master but would theoretically fit there need to be added on master first (if proper) ;)
 
+@stfx: this page will suffer a cleanup soon - didn't have time for it yet
+
 ***
 
 </code></pre>
