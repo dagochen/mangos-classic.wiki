@@ -19,18 +19,8 @@ TBC(cleaned)_COMMIT 6605f7a  by VladimirMangos (commiter TheLuda) " [s1327] More
 TBC(cleaned)_COMMIT 8216c15  by stfx (commiter Schmoozerd) " Fix lava/slime liquid extraction from WMO data. Re-extraction of vmaps required for it to work "
   97.0% contrib/vmap_extract_assembler_bin/
 
-Xfurry: not sure if actually needed
-"tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de6c8dd: de6c8dd * Schmoozerd (committer stfx)[s1445] Fix sent level in trainer spell list - this fixes problems especially with druid trainers
-Update: backported by cala: https://github.com/cmangos/mangos-classic/commit/be46a2d299e84ecdd549c9b0538ce4622b53e4f4
-
-Xfurry: what to do with copyrights?
-"tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/fbd9f10: fbd9f10 * Schmoozerd (committer Salja)[s1455] Update Copyright notice to year 2012
-
 Xfurry: not sure if this is required
 "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/aace559: aace559 * virusav (committer Salja)[s1457] Remove check for quest_template if QuestSort and SkillId match
-
-Xfurry: this commit is needed but the values may not be correct
-"tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/cf903b1: cf903b1 * Velvet (committer Nighoo)fix healing stream and mana spring totem, closes #20
 
 Xfurry: this needs to be added manually
 tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/db91352: db91352 * Schmoozerd (committer Nighoo)[s1639] Cleanup comment style
