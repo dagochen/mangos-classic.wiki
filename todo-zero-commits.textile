@@ -18,15 +18,6 @@ bq. stfx: many of those commits also exist in master/tbc and should be backporte
   19.1% src/shared/
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/0dba976 0dba976 * Salja (committer Salja)<pre><code>[z1771] Fix compiling error.
- 100.0% src/game/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/0fd7f3f 0fd7f3f * TheLuda (committer TheLuda)<pre><code>[z1772] Prevent creatues from falling under the map.
-  91.9% src/game/
-   8.0% src/shared/
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c1eca3a c1eca3a * TheLuda (committer TheLuda)<pre><code>[z1773] Drop support for VC 8.0.
    6.7% contrib/
   89.6% win/VC80/
