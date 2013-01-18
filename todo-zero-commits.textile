@@ -1,3 +1,7 @@
+bq. stfx: many of those commits also exist in master/tbc and should be backported from there due to (mostly) correct authorship. Ofc there are also some classic-only related commits but all others which dont exist on master but would theoretically fit there need to be added on master first (if proper) ;)
+
+***
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/3c9a664 3c9a664 * Sidsukana (committer Sidsukana)<pre><code>[z1769] Drop dead code (non-existed spells)
   99.6% src/game/
@@ -173,6 +177,8 @@
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
   97.4% src/game/
 
+bq. stfx: not sure whats this about, should theoretically also apply to TBC but never heard of an issue there
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e829694 e829694 * Sidsukana (committer Sidsukana)<pre><code>[z1796] Return diminishing to core. Limit duration in pre-BC was 15 sec.
   92.7% src/game/
@@ -262,20 +268,6 @@
   29.3% src/game/
   24.8% src/shared/
 
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/2416b43 2416b43 * Yaroslav Bugaev (committer Yaroslav Bugaev)<pre><code>Fixed a crash on closing mangosd.exe
- 100.0% src/game/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/3384ee4 3384ee4 * Yaroslav Bugaev (committer Yaroslav Bugaev)<pre><code>Fixed a crash on closing mangosd.exe [2]
- 100.0% src/game/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/862358c 862358c * Yaroslav Bugaev (committer Yaroslav Bugaev)<pre><code>Fixed a crash on closing mangosd.exe [3]
- 100.0% src/game/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/696bcdd 696bcdd * TheLuda (committer TheLuda)<pre><code>Merge pull request #15 from Psimage/develop
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/1ced9b6 1ced9b6 * TheLuda (committer TheLuda)<pre><code>- Removed file not needed.
  100.0% dep/ACE_wrappers/lib/
@@ -434,21 +426,6 @@
 * "zero":http://github.com/mangos-zero/server/commit/eb82823 eb82823 * Schmoozerd (committer TheLuda)<pre><code>[z1829] Fix teleport spells with TargetType (TARGET_TABLE_X_Y_Z_COORDINATES, NO_TARGET)
   86.9% src/game/
   13.0% src/shared/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/078cfb2 078cfb2 * Salja (committer TheLuda)<pre><code>[z1830] Fixed a crash on closing mangosd.exe
-  80.7% src/game/
-  19.2% src/shared/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/69fc67b 69fc67b * Salja (committer TheLuda)<pre><code>[z1831] Fixed a crash on closing mangosd.exe [2]
-  86.0% src/game/
-  13.9% src/shared/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/089fd8f 089fd8f * Salja (committer TheLuda)<pre><code>[z1832] Fixed a crash on closing mangosd.exe [3]
-  66.4% src/game/
-  33.5% src/shared/
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/7b33275 7b33275 * Nighoo (committer TheLuda)<pre><code>[z1833] Some more documentation and information for soap example
