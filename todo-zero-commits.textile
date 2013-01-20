@@ -18,10 +18,6 @@ bq. stfx: Tthere are some classic-only related commits but all others which dont
 bq. stfx: Correct fix, but shouldnt Deep Wounds code be in UnitAuraProcHandler.cpp as it is on master/tbc?
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/5646d44 5646d44 * TheLuda (committer TheLuda)<pre><code>- Removed outdated file from old autoconf based build system.
- 100.0% contrib/
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/5a5169b 5a5169b * Sidsukana (committer Sidsukana)<pre><code>[z1774] Fix speed modifiers for spells Permafrost, Improved Curse of Exhaustion, Camouflage, Pathfinding, Amplify Curse, Cheetah Sprint.
   95.8% src/game/
    4.1% src/shared/
