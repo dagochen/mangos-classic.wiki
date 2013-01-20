@@ -14,17 +14,39 @@ This has no application in classic content. Keep it here as reference in case it
 TBC(cleaned)_COMMIT 237f9ab  by VladimirMangos (commiter TheLuda) " [s1326] Implement in proper way ITEM_SPELLTRIGGER_ON_STORE (5) "
 
 DestroyItemWithOnStoreSpell does not exist in Classic - Missing another backport?
-TBC(cleaned)_COMMIT 6605f7a  by VladimirMangos (commiter TheLuda) " [s1327] More consitence use m_target for DestroyItemWithOnStoreSpell call in aura. "
+TBC(cleaned)_COMMIT 6605f7a  by VladimirMangos (commiter TheLuda) "<pre><code> [s1327] More consitence use m_target for DestroyItemWithOnStoreSpell call in aura. "
 
-TBC(cleaned)_COMMIT 8216c15  by stfx (commiter Schmoozerd) " Fix lava/slime liquid extraction from WMO data. Re-extraction of vmaps required for it to work "
+</code></pre>
+TBC(cleaned)_COMMIT 8216c15  by stfx (commiter Schmoozerd) <pre><code>" Fix lava/slime liquid extraction from WMO data. Re-extraction of vmaps required for it to work "
   97.0% contrib/vmap_extract_assembler_bin/
+</code></pre>
 
 Xfurry: not sure if this is required
-"tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/aace559: aace559 * virusav (committer Salja)[s1457] Remove check for quest_template if QuestSort and SkillId match
+
+"tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/aace559: aace559 * virusav (committer Salja)<pre><code>[s1457] Remove check for quest_template if QuestSort and SkillId match
+</code></pre>
 
 Xfurry: this needs to be added manually
-tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/db91352: db91352 * Schmoozerd (committer Nighoo)[s1639] Cleanup comment style
 
+tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/db91352: db91352 * Schmoozerd (committer Nighoo)<pre><code>[s1639] Cleanup comment style
+</code></pre>
+
+***
+
+Xfurry: Transporter commits - require additional research
+
+* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/252e045: 252e045 * kid10 (committer stfx)<pre><code>[s1685] Implement abstract classes for transporter
+  94.6% src/game/
+   3.2% win/VC100/
+</code></pre>
+
+* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/1c71e40: 1c71e40 * kid10 (committer stfx)<pre><code>[s1686] Add a TransportInfo class to WorldObjects
+  62.8% src/game/movement/
+  32.0% src/game/
+   5.1% src/shared/
+</code></pre>
+
+End of transporter commits
 ***
 
 </code></pre>
@@ -33,17 +55,6 @@ tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/db91352: db91352 * Sch
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b922f1d: b922f1d * NoReturn (committer stfx)<pre><code>Improve readme
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/252e045: 252e045 * kid10 (committer stfx)<pre><code>[s1685] Implement abstract classes for transporter
-  94.6% src/game/
-   3.2% win/VC100/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/1c71e40: 1c71e40 * kid10 (committer stfx)<pre><code>[s1686] Add a TransportInfo class to WorldObjects
-  62.8% src/game/movement/
-  32.0% src/game/
-   5.1% src/shared/
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ae68ed8: ae68ed8 * kid10 (committer stfx)<pre><code>[s1687] Add RemoveSpellsCausingAura to remove auras of type and caster
