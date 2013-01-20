@@ -60,11 +60,6 @@ bq. stfx: not sure whats this about, should theoretically also apply to TBC but 
    3.6% src/shared/
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/5b23e5f 5b23e5f * Sidsukana (committer Sidsukana)<pre><code>[z1801] Implement HealBy() AI method.
-  89.4% src/game/
-  10.5% src/shared/
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/205862d 205862d * Salja (committer Sidsukana)<pre><code>[z1803] Fix Nightfall with changes. Thx Salja.
   88.3% src/game/
   11.6% src/shared/
