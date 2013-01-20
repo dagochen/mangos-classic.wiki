@@ -3,10 +3,6 @@ bq. stfx: Tthere are some classic-only related commits but all others which dont
 ***
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/3c9a664 3c9a664 * Sidsukana (committer Sidsukana)<pre><code>[z1769] Drop dead code (non-existed spells)
-  99.6% src/game/
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/ce2074e ce2074e * Sidsukana (committer Sidsukana)<pre><code>re-typo
  100.0% src/game/
 
