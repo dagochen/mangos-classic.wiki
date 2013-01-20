@@ -104,15 +104,6 @@ bq. stfx: not sure whats this about, should theoretically also apply to TBC but 
  100.0% src/game/
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/49daa44 49daa44 * TheLuda (committer TheLuda)<pre><code>[z1838] Dropped TBCisms.
-  97.4% src/game/
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/a132132 a132132 * TheLuda (committer TheLuda)<pre><code>- Removed SkillDiscovery and SkillExtraItem from Windows build.
-  69.1% win/VC100/
-  30.8% win/VC90/
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/06f5bb3 06f5bb3 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Enrage Armor. Thanks to Salja
  100.0% src/game/
 
