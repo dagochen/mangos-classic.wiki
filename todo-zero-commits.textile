@@ -1,4 +1,5 @@
 bq. stfx: Tthere are some classic-only related commits but all others which dont exist on master but would theoretically fit there need to be added on master first (if proper) ;)
+cala : commented some of the commits. I have to review others.
 
 ***
 
@@ -23,11 +24,15 @@ bq. stfx: Correct fix, but shouldnt Deep Wounds code be in UnitAuraProcHandler.c
   97.4% src/game/
 
 bq. stfx: not sure whats this about, should theoretically also apply to TBC but never heard of an issue there
+cala : tested take ammo and found issue on current revision: ammo are not taken for all spells
+(ex: 'arcane shot' does not take ammo but 'serpent sting' does). However, if no ammo in inventory no ranged spell can be casted, even those like 'arcane shot' that do not take ammo (though probably should take). I'll try to test this commit.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e829694 e829694 * Sidsukana (committer Sidsukana)<pre><code>[z1796] Return diminishing to core. Limit duration in pre-BC was 15 sec.
   92.7% src/game/
    7.2% src/shared/
+
+bq. cala: this one is wrong. According to * "Diminishing return":http://www.wowwiki.com/Diminishing_returns * and * "Patch 1.4":http://www.wowwiki.com/Patch_1.4.0 * diminishing return does not reduce spell duration to 15 sec, instead When a spell with diminishing returns is used against a target in PvP, the first effect has full duration. On the second use of the same category of spell (e.g. slowing), that spell's duration is reduced by 50%. On the third use, the duration is reduced by 75%. On the fourth attempt, the target becomes immune to the spell. Spells must be used on the same target within 15 seconds of the *end* of the duration in order to be diminished. 
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/4d68c37 4d68c37 * Salja (committer Salja)<pre><code>[z1798] Combustion (remove main aura) and (remove triggered aura stack) by Unlern Talents.
@@ -99,9 +104,13 @@ bq. stfx: not sure whats this about, should theoretically also apply to TBC but 
 * "zero":http://github.com/mangos-zero/server/commit/f026561 f026561 * Cala Haryon (committer Cala Haryon)<pre><code>Modify the mana regeneration rate to be correct for 1.12 and below.
  100.0% src/game/
 
+bq. cala : this one is ok. See * "Mana regenaration":http://www.wowwiki.com/Talk:Mana_regeneration *
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c041d59 c041d59 * Cala Haryon (committer Cala Haryon)<pre><code>Fix glancing blows formula for zero.
  100.0% src/game/
+
+bq. cala : this on is ok. See * "Glancing blow":http://www.wowwiki.com/Glancing_blow *
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/06f5bb3 06f5bb3 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Enrage Armor. Thanks to Salja
