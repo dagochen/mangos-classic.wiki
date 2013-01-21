@@ -56,69 +56,6 @@ End of transporter commits
 ***
 
 </code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/9bd0c28: 9bd0c28 * cyberium (committer Xfurry)<pre><code>[s1723] Improve AreaTrigger teleport requirement checks
-   3.0% sql/updates/
-  94.1% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/fb0f2d9: fb0f2d9 * Schmoozerd (committer Xfurry)<pre><code>[s1724] Improve target selection for TARGET_DUELVSPLAYER
-  87.7% src/game/
-  12.2% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/afa92cd: afa92cd * Schmoozerd (committer Xfurry)<pre><code>[s1725] Improve EffectTeleUnitsFaceCaster and target-selection for position targets
-  94.1% src/game/
-   5.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/277a3cd: 277a3cd * Xfurry (committer Xfurry)<pre><code>[s1726] Implement spell 42621
-  92.0% src/game/
-   7.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/68b2622: 68b2622 * Xfurry (committer Xfurry)<pre><code>[s1727] Implement some spells used in the Jan'alai encounter
-  95.7% src/game/
-   4.2% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de0a164: de0a164 * Schmoozerd (committer Xfurry)<pre><code>[s1728] Let GetMapEntranceTrigger and GetGoBackTrigger work in a better defined order
-  97.4% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/d1d81d5: d1d81d5 * cyberium (committer Xfurry)<pre><code>[s1729] Rewrite Checks required when entering a map
-  99.5% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/70f8fbf: 70f8fbf * Schmoozerd (committer Xfurry)<pre><code>[s1730] Improve the RepopAtGraveyard handling of last commit. Thx to rsa for pointing
-  96.3% src/game/
-   3.6% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/6042967: 6042967 * Schmoozerd (committer Xfurry)<pre><code>[s1731] Improve ObjectMgr::GetGoBackTrigger to get back to a trigger that actually ports into the map that could not be entered
-  32.7% doc/
-  63.2% src/game/
-   3.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/d18aed5: d18aed5 * Schmoozerd (committer Xfurry)<pre><code>[s1732] Fixup problems with recent teleportation changes
-  93.6% src/game/
-   6.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/29448bf: 29448bf * Schmoozerd (committer Xfurry)<pre><code>[s1733] Add exception to unneeded check for spell 30009
-  81.9% src/game/
-  18.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/8299d95: 8299d95 * kid10 (committer Xfurry)<pre><code>[s1735] Improve Initialisation of COMMAND_ATTACK field
-  98.2% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/3939d8e: 3939d8e * Xfurry (committer Xfurry)<pre><code>[s1736] Fix build after the previous commits
-  66.8% src/game/
-  33.1% src/shared/
-
-</code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b14fd70: b14fd70 * Schmoozerd (committer Xfurry)<pre><code>[s1737] Implement support to track aura targets more genericly
   99.4% src/game/
 
