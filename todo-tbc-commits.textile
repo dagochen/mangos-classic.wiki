@@ -26,11 +26,6 @@ Xfurry: not sure if this is required
 "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/aace559: aace559 * virusav (committer Salja)<pre><code>[s1457] Remove check for quest_template if QuestSort and SkillId match
 </code></pre>
 
-Xfurry: this needs to be added manually
-
-tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/db91352: db91352 * Schmoozerd (committer Nighoo)<pre><code>[s1639] Cleanup comment style
-</code></pre>
-
 ***
 
 Xfurry: Transporter commits - require additional research
@@ -46,211 +41,15 @@ Xfurry: Transporter commits - require additional research
    5.1% src/shared/
 </code></pre>
 
-End of transporter commits
-
-***
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/8a19fad: 8a19fad * stfx (committer stfx)<pre><code>Initial commit for C-MaNGOS (TBC)
-  76.7% contrib/backporting/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b922f1d: b922f1d * NoReturn (committer stfx)<pre><code>Improve readme
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ae68ed8: ae68ed8 * kid10 (committer stfx)<pre><code>[s1687] Add RemoveSpellsCausingAura to remove auras of type and caster
-  90.0% src/game/
-   9.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/0b78490: 0b78490 * kid10 (committer stfx)<pre><code>[s1688] Unify changing movement style for Units
-  98.2% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/0d80f50: 0d80f50 * Schmoozerd (committer stfx)<pre><code>[s1689] Keep equipment when transforming by spell
-  85.8% src/game/
-  14.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/e19e6b8: e19e6b8 * Reamer (committer stfx)<pre><code>[s1690] Wrap up the packet sending for a knockbacked player to WorldSession::SendKnockBack
-  96.0% src/game/
-   3.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/55f39d6: 55f39d6 * cyberium (committer stfx)<pre><code>[s1691] Add support for server-side npc summon spells
-   7.6% sql/updates/
-  55.0% sql/
-  31.0% src/game/
-   6.2% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/1c42f7a: 1c42f7a * cyberium (committer stfx)<pre><code>[s1692] Implement some server side summons spells
-  38.9% sql/updates/
-  38.5% sql/
-  16.8% src/game/
-   5.6% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/2c70500: 2c70500 * X-Savior (committer stfx)<pre><code>[s1693] Improve EventAI documentation file
-  99.7% doc/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ee1cabd: ee1cabd * rsa (committer stfx)<pre><code>[s1694] Move BattleGround code to separate BattleGround directory. Also some corrects to unload BG's
-  49.3% src/game/BattleGround/
-  49.6% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/9f7f762: 9f7f762 * Schmoozerd (committer stfx)<pre><code>[s1695] Improve error output for Pets without proper faction
-  32.5% doc/
-  60.6% src/game/
-   6.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/89d2353: 89d2353 * evil-at-wow (committer stfx)<pre><code>[s1696] Fix some warnings
-  66.2% src/game/
-  32.1% src/shared/Database/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/41470a0: 41470a0 * Reamer (committer stfx)<pre><code>[s1697] Implement SPELL_EFFECT_KNOCKBACK_FROM_POSITION (144)
-  94.9% src/game/
-   5.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/de538d5: de538d5 * Schmoozerd (committer stfx)<pre><code>[s1698] Add wrapper to access spell locations
-  97.4% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b0d221f: b0d221f * Schmoozerd (committer Schmoozerd)<pre><code>Improve backporting script
- 100.0% contrib/backporting/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/98a3b97: 98a3b97 * Schmoozerd (committer Xfurry)<pre><code>[s1699] Add some placeholders for missing target types
-  91.4% src/game/
-   8.5% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/832ad5d: 832ad5d * Shyax (committer Xfurry)<pre><code>[s1700] Fix more warnings
-   4.7% src/game/BattleGround/
-  85.8% src/game/
-   6.3% src/shared/Database/
-   3.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/fbd00b2: fbd00b2 * Schmoozerd (committer Xfurry)<pre><code>[s1701] Improve a little thing from last commit. Thanks to Reamer for pointing
-  98.2% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/c87f9fb: c87f9fb * Shyax (committer Xfurry)<pre><code>[s1702] Fix more warnings.
-  75.1% src/game/
-  18.3% src/mangosd/
-   6.5% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/cc1444d: cc1444d * Schmoozerd (committer Xfurry)<pre><code>[s1703] Improve support for game/ subdirectories
-   4.2% src/game/AuctionHouseBot/
-  45.9% src/game/BattleGround/
-  27.5% src/game/OutdoorPvP/
-  14.4% win/VC100/
-   5.4% win/VC90/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/6781979: 6781979 * Shyax (committer Xfurry)<pre><code>[s1704] Remove useless casting and use SIZEFMTD instead in strings.
-  98.3% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/c455e1c: c455e1c * Reamer (committer Xfurry)<pre><code>[s1705] Add a missing break
-  38.4% src/game/
-  61.5% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/24acc6d: 24acc6d * Schmoozerd (committer Xfurry)<pre><code>[s1706] Change behaviour of text selection for gossip menus
-  95.6% src/game/
-   4.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/831ca36: 831ca36 * Schmoozerd (committer Xfurry)<pre><code>[s1707] Implement spell 30769
-  89.1% src/game/
-  10.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/fb699d8: fb699d8 * stfx (committer Xfurry)<pre><code>[s1708] Remove unused argument from OutdoorPvP::HandlePlayerKillInsideArea
-  44.9% src/game/OutdoorPvP/
-  53.2% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a86dd84: a86dd84 * stfx (committer Xfurry)<pre><code>[s1709] Remove unneeded InBattleGround() as it is already checked by GetBattleGround()
-  94.2% src/game/
-   5.7% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/2749fee: 2749fee * stfx (committer Xfurry)<pre><code>[s1710] Add HandleEvent and HandleGameObjectCreate to battleground class
-  21.0% src/game/BattleGround/
-  74.6% src/game/
+* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ffd46e6: ffd46e6 * kid10 (committer Xfurry)<pre><code>[s1734] Add abstract Board/Unboard Passenger functions to TransportBase
+  95.7% src/game/
    4.2% src/shared/
 
 </code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b65b856: b65b856 * stfx (committer Xfurry)<pre><code>[s1711] Improve BG - Eye of the Storm
-  90.7% src/game/BattleGround/
-   9.1% src/game/
 
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/f938110: f938110 * stfx (committer Xfurry)<pre><code>[s1712] Merge Player::CanUseOutdoorCapturePoint into Player::CanUseCapturePoint
-  11.5% src/game/OutdoorPvP/
-  85.4% src/game/
+End of transporter commits
 
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/bddded2: bddded2 * stfx (committer Xfurry)<pre><code>[s1713] Fix MSG_BATTLEGROUND_PLAYER_POSITIONS in BG - Eye of the Storm
-  98.2% src/game/BattleGround/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a5d3cdd: a5d3cdd * stfx (committer Xfurry)<pre><code>[s1714] Related bg cleanups of EY cleanup
-  99.2% src/game/BattleGround/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/19b621a: 19b621a * stfx (committer Xfurry)<pre><code>[s1715] Fix honor / reputation gains in AB and EY
-  94.8% src/game/BattleGround/
-   5.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/5f53a78: 5f53a78 * stfx (committer Xfurry)<pre><code>[s1716] Move opvpmgr based capture point saving / loading to opvp class
-   5.3% src/game/BattleGround/
-  51.8% src/game/OutdoorPvP/
-  42.2% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ee5480b: ee5480b * zerg (committer Xfurry)<pre><code>[s1717] Fix possible memory leaks in Outdoor PvP
-  50.8% src/game/OutdoorPvP/
-  49.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/5252be5: 5252be5 * zerg (committer Xfurry)<pre><code>[s1718] Fix some problems detected by static code analysis
-  35.3% src/game/BattleGround/
-  51.9% src/game/
-  12.7% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/71924ff: 71924ff * Schmoozerd (committer Xfurry)<pre><code>[s1719] Add support to link summoned npcs with following
-  87.2% src/game/
-  12.7% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/83750c9: 83750c9 * Schmoozerd (committer Xfurry)<pre><code>[s1720] Refactor code around SMSG_PLAY_SPELL_VISUAL, drop dead code from Spell
-  95.5% src/game/
-   4.4% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/882773d: 882773d * Schmoozerd (committer Xfurry)<pre><code>Fixup script_command documentation. Thanks to crackm for pointing
- 100.0% doc/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/c4fb151: c4fb151 * Xfurry (committer Xfurry)<pre><code>[s1721] Implement some spells used in the Shade of Aran encounter
-  95.1% src/game/
-   4.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/10ec4fd: 10ec4fd * Xfurry (committer Xfurry)<pre><code>[s1722] Implement spell 30835
-  87.6% src/game/
-  12.3% src/shared/
+***
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/9bd0c28: 9bd0c28 * cyberium (committer Xfurry)<pre><code>[s1723] Improve AreaTrigger teleport requirement checks
@@ -305,11 +104,6 @@ End of transporter commits
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/29448bf: 29448bf * Schmoozerd (committer Xfurry)<pre><code>[s1733] Add exception to unneeded check for spell 30009
   81.9% src/game/
   18.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ffd46e6: ffd46e6 * kid10 (committer Xfurry)<pre><code>[s1734] Add abstract Board/Unboard Passenger functions to TransportBase
-  95.7% src/game/
-   4.2% src/shared/
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/8299d95: 8299d95 * kid10 (committer Xfurry)<pre><code>[s1735] Improve Initialisation of COMMAND_ATTACK field
