@@ -75,55 +75,6 @@ End of disengage commits
 ***
 
 </code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b503d83: b503d83 * Schmoozerd (committer Xfurry)<pre><code>[s1772] Implement UNIT_STAT_RUNNING to mark default running behaviour. Clone #17
-  97.4% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/d88e36b: d88e36b * Schmoozerd (committer Xfurry)<pre><code>[s1773] Fix combination of fleeing and rooted behaviour
-  93.4% src/game/
-   6.5% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/7e7e876: 7e7e876 * Xfurry (committer Xfurry)<pre><code>[s1774] Add forgotten update for VC files
-   3.1% src/shared/
-  94.0% win/VC100/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/221e635: 221e635 * Cyberium (committer Xfurry)<pre><code>[s1775] Assign PlayerMovement log to LogFilter_PlayerMoves
-  33.1% src/game/
-  28.0% src/mangosd/
-  38.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/e5b5b0b: e5b5b0b * Reamer (committer Xfurry)<pre><code>[s1776] Replace SMSG_FOCE_MOVE_[UN]ROOT with SetRoot wrapper
-  97.3% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/aef1bab: aef1bab * Schmoozerd (committer Xfurry)<pre><code>[s1777] Improve spell target checks for targets with pre-filling target type
-  98.3% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ed031aa: ed031aa * Schmoozerd (committer Xfurry)<pre><code>Improve error output for SpineInitArgs check
- 100.0% src/game/movement/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/def71ae: def71ae * Sergey (committer Xfurry)<pre><code>Fix typo
- 100.0% src/game/movement/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/eaa31e8: eaa31e8 * Xfurry (committer Xfurry)<pre><code>[s1778] Implement some spells used by Illidan Stormrage
-  97.0% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/799eeb2: 799eeb2 * Schmoozerd (committer Xfurry)<pre><code>Cleanup in contrib related to data extraction
-  10.8% contrib/dbcEditer/
-  61.1% contrib/extractor/libmpq/
-   8.0% contrib/extractor/
-   3.8% contrib/git_id/
-   5.0% contrib/mmap/src/
-   9.8% contrib/vmap_extractor/vmapextract/
-
-</code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/49abe10: 49abe10 * SilverIce (committer Xfurry)<pre><code>[s1779] Improve VMap extraction. Also extract gameobject models
   98.5% contrib/vmap_extractor/vmapextract/
 
