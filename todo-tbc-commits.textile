@@ -58,152 +58,21 @@ End of transporter commits
 
 ***
 
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/8d196df: 8d196df * Cyberium (committer Xfurry)<pre><code>[s1743] SQLStorage cleanup and rewrite. Introduce new abstract class SQLStorageBase
-  27.7% src/game/
-  71.9% src/shared/Database/
+Xfurry: Disengage commits - not sure if apply to classic
 
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/2b1d7a4: 2b1d7a4 * SilverIce (committer Xfurry)<pre><code>[s1744] Implement SQLHashStorage
-  12.9% src/game/
-  84.9% src/shared/Database/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a86a16f: a86a16f * Schmoozerd (committer Xfurry)<pre><code>[s1745] Ignore MechanicImmuneMask(from database) for self-cast spells
-  98.2% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/eca55b7: eca55b7 * Shyax (committer Xfurry)<pre><code>[s1746] Drop old condition system in core
-  99.2% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/94c716d: 94c716d * Schmoozerd (committer Xfurry)<pre><code>[s1747] Ensure EVENT_T_GENERIC_TIMER is proper initialized on create. Thanks to Reamer for spotting this glitch
-  94.0% src/game/
-   5.9% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a4b57e9: a4b57e9 * Schmoozerd (committer Xfurry)<pre><code>[s1748] Add data iterator for SQLStorage to directly iterate over the data
-  49.2% src/game/
-  48.2% src/shared/Database/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/8e505f4: 8e505f4 * Schmoozerd (committer Xfurry)<pre><code>[s1749] Add SQLMultiStorage to store SQL tables with multi-index accessing
-  98.4% src/shared/Database/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/bb375f2: bb375f2 * Cyberium (committer Xfurry)<pre><code>[s1750] Add new table `creature_template_spells` to store a creature's spells
-  17.3% sql/updates/
-  17.9% sql/
-  60.5% src/game/
-   4.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ce8b802: ce8b802 * Schmoozerd (committer Xfurry)<pre><code>[s1751] Fix a bug for FT_NA* fields in source string
-  96.9% src/shared/Database/
-   3.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/332be07: 332be07 * Schmoozerd (committer Xfurry)<pre><code>[s1752] Fix loot problems introduced with recent commit. Thanks to Jethro for pointing
-  96.9% src/game/
-   3.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/cfd081a: cfd081a * Schmoozerd (committer Xfurry)<pre><code>[s1753] Improve pathfinding for swimming mobs, also consider dynamic flying as flying
-  95.6% src/game/
-   4.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/1abe96b: 1abe96b * Schmoozerd (committer Xfurry)<pre><code>Forgoten change from last commit
- 100.0% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/4ef6c82: 4ef6c82 * Schmoozerd (committer Xfurry)<pre><code>[s1754] Fix a typo in the DBScriptsEngine
-  68.0% src/game/
-  32.0% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/dca0533: dca0533 * Schmoozerd (committer Xfurry)<pre><code>[s1755] Fix another type in DBScriptsEngine. Also improve COMMAND_PLAY_SOUND
-  94.8% src/game/
-   5.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a6137ef: a6137ef * Schmoozerd (committer Xfurry)<pre><code>[s1756] Update the SET_FIELD, FLAG_SET and FLAG_REMOVE commands
-  98.7% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/39cbcb1: 39cbcb1 * Grz3s (committer Xfurry)<pre><code>[s1757] Fix a typo
-  65.4% src/game/
-  34.5% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/901cc2e: 901cc2e * Schmoozerd (committer Xfurry)<pre><code>[s1758] Do some Coding Style Cleanups
-  20.3% src/game/OutdoorPvP/
-  78.6% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/23f0f4f: 23f0f4f * Schmoozerd (committer Xfurry)<pre><code>[s1759] Fix No_PCH and allow TARGET_AREAEFFECT_GO_AROUND_SOURCE to be added to spell_script_target table
-  33.2% src/game/
-  58.3% src/shared/Database/
-   8.4% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ed47b0c: ed47b0c * Den (committer Xfurry)<pre><code>[s1760] Remove some not required things
-  61.1% src/game/
-  38.8% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a4854ce: a4854ce * Cyberium (committer Xfurry)<pre><code>[s1761] Rename vmaps extractor folder and project name
-  53.3% contrib/extractor_binary/
-  18.6% contrib/vmap_extractor/vmapextract/
-   3.8% contrib/vmap_extractor/win/
-  18.6% contrib/vmap_extractor_v3/vmapextract/
-   3.8% contrib/vmap_extractor_v3/win/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/1d32b88: 1d32b88 * Xfurry (committer Xfurry)<pre><code>[s1762] Implement some spell effects and target limitation for Magtheridon
-  88.6% src/game/
-  11.3% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/0a6ce83: 0a6ce83 * Schmoozerd (committer Xfurry)<pre><code>[s1763] Fix engrish, thanks to Danycm for pointing. Also change some alignment
-  99.1% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/c1b8df0: c1b8df0 * Zakamurite (committer Xfurry)<pre><code>[s1764] Fix a typo
-  69.5% src/game/
-  30.4% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/edbb1ff: edbb1ff * Xfurry (committer Xfurry)<pre><code>[s1765] Add some target limitations and exception for some spells used in BT and SWP
-  97.0% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ec3722e: ec3722e * faramir118 (committer Xfurry)<pre><code>[s1766] Remove some code from pathfinding
-  97.0% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/f488dc2: f488dc2 * faramir118 (committer Xfurry)<pre><code>[s1767] distinguish between updateDestination and speedChanged
-  98.6% src/game/
-
-</code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/55d1fb6: 55d1fb6 * Den (committer Xfurry)<pre><code>[s1768] Fix Spell::CheckCast for Disengage
   82.3% src/game/
   17.6% src/shared/
-
 </code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/59522d5: 59522d5 * Den (committer Xfurry)<pre><code>[s1769] Add InCombat check for targets of SPELL_EFFECT_DISTRACT
-  93.9% src/game/
-   6.0% src/shared/
 
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/141449d: 141449d * Schmoozerd (committer Xfurry)<pre><code>[s1770] Hotfix aura stacking for non-passive spells
-  82.6% src/game/
-  17.3% src/shared/
-
-</code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/bd5ce36: bd5ce36 * rsa (committer Xfurry)<pre><code>[s1771] Make check for Disengange like spells of [12215] more generic
   90.0% src/game/
    9.9% src/shared/
+</code></pre>
+
+End of disengage commits
+
+***
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b503d83: b503d83 * Schmoozerd (committer Xfurry)<pre><code>[s1772] Implement UNIT_STAT_RUNNING to mark default running behaviour. Clone #17
