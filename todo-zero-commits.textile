@@ -66,15 +66,21 @@ bq. cala: this one is wrong. According to * "Diminishing return":http://www.woww
   66.8% src/game/
   33.1% src/shared/
 
+bq. cala : I guess thi is no longer usefull with all the recent TBC backports. Will test it.
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/482ca12 482ca12 * Sidsukana (committer Sidsukana)<pre><code>[z1805] Fix Improved Sprint.
   76.2% src/game/
   23.7% src/shared/
 
+bq. cala : This one looks ok but I will test it because I'm surprised it is not fixed in TBC also.
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e0a0426 e0a0426 * Sidsukana (committer Sidsukana)<pre><code>[z1806] Fix HP change in bear forms.
   84.3% src/game/
   15.6% src/shared/
+
+bq. cala : Seems ok but need to be tested. I'll do it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/84e3d1c 84e3d1c * Sidsukana (committer Sidsukana)<pre><code>[z1807] Fix spell 6346.
@@ -82,10 +88,14 @@ bq. cala: this one is wrong. According to * "Diminishing return":http://www.woww
   18.4% sql/
   30.2% src/shared/
 
+bq. cala : This one is OK but this is only for DB. No need to backport to core. I'll put it into DB if not already there.
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/a623e41 a623e41 * Sidsukana (committer Sidsukana)<pre><code>[z1808] Fix talent Heart of the Wild. Actually for 1.12.x.
   66.2% src/game/
   33.7% src/shared/
+
+bq. cala : this one should be ok. Heart of the Wild modifier for cat form were not cut by half before WotLK. Thus, this should also apply to TBC. I will test it nonetheless.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/b2d8643 b2d8643 * Sidsukana (committer Sidsukana)<pre><code>[z1809] Fix item 23197.
@@ -94,11 +104,15 @@ bq. cala: this one is wrong. According to * "Diminishing return":http://www.woww
   29.3% src/game/
   24.8% src/shared/
 
+bq. cala : need to be tested. I'll do it.
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/621a2de 621a2de * Sidsukana (committer TheLuda)<pre><code>[z1824] Fix item 23197.
   40.2% sql/updates/
   23.9% sql/
   35.8% src/shared/
+
+bq. cala : Can be trashed: DB only update and already handled by previous commit.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/f026561 f026561 * Cala Haryon (committer Cala Haryon)<pre><code>Modify the mana regeneration rate to be correct for 1.12 and below.
@@ -116,43 +130,43 @@ bq. cala : this one is ok. See * "Glancing blow":http://www.wowwiki.com/Glancing
 * "zero":http://github.com/mangos-zero/server/commit/06f5bb3 06f5bb3 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Enrage Armor. Thanks to Salja
  100.0% src/game/
 
-bq. Spell id and armor reduction values are correct (see * "rage generation - druid subsection":http://www.wowwiki.com/Rage *). Not sure about the aura id. However, Zakarumite stated that this spell is already in dbc and don't need to be done in core. I'll test it.
+bq. cala : Spell id and armor reduction values are correct (see * "rage generation - druid subsection":http://www.wowwiki.com/Rage *). Not sure about the aura id. However, Zakarumite stated that this spell is already in dbc and don't need to be done in core. I'll test it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/d09c299 d09c299 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Shaman Spell Rockbiter Weapon. Patch by Zataron, Thanks Salja
  100.0% src/game/
 
-bq. Even after this commit, I got issues from users saying this still not work as intented. Maybe we should trash this commit and fix the spell anew by opening an issue.
+bq. cala : Even after this commit, I got issues from users saying this still not work as intented. Maybe we should trash this commit and fix the spell anew by opening an issue.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/6cffeff 6cffeff * Cala Haryon (committer Cala Haryon)<pre><code>Fix Sheeped/Feared Targets Bugging. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. With all the recent backports from TBC to classic related to similar issues, I'm note sure this one is still needed. I will also test it.
+bq. cala : With all the recent backports from TBC to classic related to similar issues, I'm note sure this one is still needed. I will also test it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/65baeed 65baeed * Cala Haryon (committer Cala Haryon)<pre><code>Lower Stealth Detection of Creatures. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. I will also test if this is still needed but I doubt it.
+bq. cala : I will also test if this is still needed but I doubt it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/22d7054 22d7054 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Aggro issues of Npc Summons. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. With all the recents TBC backports about pets, this one should no longer be needed.
+bq. cala : With all the recents TBC backports about pets, this one should no longer be needed.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/f7debc1 f7debc1 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Attackpower in Cat and Bear Form. Patch by Zataron & Salja
  100.0% src/game/
 
-bq. Core currently use TBC values for druid AP (see * "Attack Power as of April 18th 2008":http://www.wowwiki.com/Attack_power?diff=1317844&oldid=1308858 *). However, I'm unable to find if there were different in classic. I guess so as feral druids got a big "up" in TBC but without correct 1.12 values, we should trash this commit and but put a note in StatSystem.cpp stating these values need to be confirmed.
+bq. cala: Core currently use TBC values for druid AP (see * "Attack Power as of April 18th 2008":http://www.wowwiki.com/Attack_power?diff=1317844&oldid=1308858 *). However, I'm unable to find if there were different in classic. I guess so as feral druids got a big "up" in TBC but without correct 1.12 values, we should trash this commit and but put a note in StatSystem.cpp stating these values need to be confirmed.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e45f908 e45f908 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Beastslayer Damage Bonus. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. Note sure this one is really needed. Silly me. I will test it.
+bq. cala : Note sure this one is really needed. Silly me. I will test it.
 
 </code></pre>
 FILE LAST UPDATED BASED ON... "zero":http://github.com/mangos-zero/server/commit/9293a6d 9293a6d * TheLuda (committer TheLuda)
