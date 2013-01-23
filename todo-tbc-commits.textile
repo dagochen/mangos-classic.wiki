@@ -69,23 +69,19 @@ bq. Xfurry: Disengage commits - not sure if apply to classic
   15.6% src/shared/
 
 bq. stfx: On 1.12 I am pretty sure that SMSG_PET_CAST_FAILED doesnt have the added cast_count but then again neither has SMSG_CAST_FAILED. Maybe those two cant use the same structure on 1.12 as its done on master/tbc.
-
 </code></pre>
 
-End of disengage commits
-
-***
-
-</code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ab78737: ab78737 * Schmoozerd (committer Xfurry)<pre><code>[s1840] Unify Received opcode messages
    4.0% src/game/BattleGround/
   92.6% src/game/
    3.3% src/shared/
-
 </code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/c56f82b: c56f82b * Xfurry (committer Xfurry)<pre><code>Fix the broken SQL file
- 100.0% sql/updates/
 
+bq. Xfurry: the commit above has some build issues on Win and I couldn't find a way to fix it.Poke Stfx of Schmoozerd for this
+
+End of other misc commits
+
+***
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a1e43d6: a1e43d6 * Schmoozerd (committer Xfurry)<pre><code>[s1841] Support non-player conditions
   99.3% src/game/
