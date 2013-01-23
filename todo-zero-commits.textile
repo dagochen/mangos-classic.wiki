@@ -1,5 +1,5 @@
 bq. stfx: Tthere are some classic-only related commits but all others which dont exist on master but would theoretically fit there need to be added on master first (if proper) ;)
-cala : commented some of the commits. I have to review others.
+cala : commented some of the commits.
 
 ***
 
@@ -15,7 +15,7 @@ bq. stfx: Correct fix, but shouldnt Deep Wounds code be in UnitAuraProcHandler.c
   95.8% src/game/
    4.1% src/shared/
 
-bq. cala : Surprising one. I will also test it.
+bq. [TEST] cala : Surprising one. I will also test it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/1fa35f3 1fa35f3 * TheLuda (committer TheLuda)<pre><code>Use the internal rank number for battleground statistics.
@@ -23,12 +23,13 @@ bq. cala : Surprising one. I will also test it.
 
 bq. cala : Don't see the purpose of this one. Is it still relevant after all the fixes made on TBC/WotLK and backported?
 stfx: backports have probably nothing to do with all of the commits here. Really not sure what this should have fixed
+cala: then maybe we should follow the wise rule "it it is broken, don't fix it?"
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
   97.4% src/game/
 
-bq. stfx: not sure whats this about, should theoretically also apply to TBC but never heard of an issue there
+bq. [TEST] stfx: not sure whats this about, should theoretically also apply to TBC but never heard of an issue there
 cala : tested take ammo and found issue on current revision: ammo are not taken for all spells
 (ex: 'arcane shot' does not take ammo but 'serpent sting' does). However, if no ammo in inventory no ranged spell can be casted, even those like 'arcane shot' that do not take ammo (though probably should take). I'll try to test this commit.
 stfx: was this behavior ever changed? it should be tested/fixed on tbc also if needed
@@ -45,7 +46,7 @@ bq. [REMOVE] cala: this one is wrong. According to * "Diminishing return":http:/
   91.2% src/game/
    8.7% src/shared/
 
-bq. cala : Don't sure this is needed. Will test it.
+bq. [TEST] cala : Don't sure this is needed. Will test it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/b7a8540 b7a8540 * Sidsukana (committer Sidsukana)<pre><code>[z1799] Remove extra mods code.
@@ -75,14 +76,14 @@ bq. [REMOVE] cala : should be trashed: this basically revert commit e829694 whic
   88.3% src/game/
   11.6% src/shared/
 
-bq. cala : not sure about this one. Will test.
+bq. [TEST] cala : not sure about this one. Will test.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/7962b72 7962b72 * Sidsukana (committer Sidsukana)<pre><code>[z1804] Fix CMSG_CHAT_IGNORED. Also fixed kick players if ignored player writing to them.
   66.8% src/game/
   33.1% src/shared/
 
-bq. cala : I guess thi is no longer usefull with all the recent TBC backports. Will test it.
+bq. [TEST] cala : I guess thi is no longer usefull with all the recent TBC backports. Will test it.
 stfx: it might very well be useful as backports have nothing to do with it.
 
 </code></pre>
@@ -90,14 +91,14 @@ stfx: it might very well be useful as backports have nothing to do with it.
   76.2% src/game/
   23.7% src/shared/
 
-bq. cala : This one looks ok but I will test it because I'm surprised it is not fixed in TBC also.
+bq. [TEST] cala : This one looks ok but I will test it because I'm surprised it is not fixed in TBC also.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e0a0426 e0a0426 * Sidsukana (committer Sidsukana)<pre><code>[z1806] Fix HP change in bear forms.
   84.3% src/game/
   15.6% src/shared/
 
-bq. cala : Seems ok but need to be tested. I'll do it.
+bq. [TEST] cala : Seems ok but need to be tested. I'll do it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/84e3d1c 84e3d1c * Sidsukana (committer Sidsukana)<pre><code>[z1807] Fix spell 6346.
@@ -105,7 +106,7 @@ bq. cala : Seems ok but need to be tested. I'll do it.
   18.4% sql/
   30.2% src/shared/
 
-bq. cala : This one is OK but this is only for DB. No need to backport to core. I'll put it into DB if not already there.
+bq. [TEST] cala : This one is OK but this is only for DB. No need to backport to core. I'll put it into DB if not already there.
 stfx: There are some tables which are managed by mangos and not the database providers. this one is one of them.
 
 </code></pre>
@@ -113,7 +114,7 @@ stfx: There are some tables which are managed by mangos and not the database pro
   66.2% src/game/
   33.7% src/shared/
 
-bq. cala : this one should be ok. Heart of the Wild modifier for cat form were not cut by half before WotLK. Thus, this should also apply to TBC. I will test it nonetheless.
+bq. [TEST] cala : this one should be ok. Heart of the Wild modifier for cat form were not cut by half before WotLK. Thus, this should also apply to TBC. I will test it nonetheless.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/b2d8643 b2d8643 * Sidsukana (committer Sidsukana)<pre><code>[z1809] Fix item 23197.
@@ -122,7 +123,7 @@ bq. cala : this one should be ok. Heart of the Wild modifier for cat form were n
   29.3% src/game/
   24.8% src/shared/
 
-bq. cala : need to be tested. I'll do it.
+bq. [TEST] cala : need to be tested. I'll do it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/621a2de 621a2de * Sidsukana (committer TheLuda)<pre><code>[z1824] Fix item 23197.
@@ -132,24 +133,25 @@ bq. cala : need to be tested. I'll do it.
 
 bq. cala : Can be trashed: DB only update and already handled by previous commit.
 stfx: There are some tables which are managed by mangos and not the database providers. this one is one of them.
+cala: I did not know, my apologies :) . Yet this SQL query is already done in above commit b2d8643 and the sole result of this commit would be to alter db_version. This is why I advice to remove it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/f026561 f026561 * Cala Haryon (committer Cala Haryon)<pre><code>Modify the mana regeneration rate to be correct for 1.12 and below.
  100.0% src/game/
 
-bq. cala : this one is ok. See * "Mana regenaration":http://www.wowwiki.com/Talk:Mana_regeneration *
+bq. [OK] cala : this one is ok. See * "Mana regenaration":http://www.wowwiki.com/Talk:Mana_regeneration *
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c041d59 c041d59 * Cala Haryon (committer Cala Haryon)<pre><code>Fix glancing blows formula for zero.
  100.0% src/game/
 
-bq. cala : this one is ok. See * "Glancing blow":http://www.wowwiki.com/Glancing_blow *
+bq. [OK] cala : this one is ok. See * "Glancing blow":http://www.wowwiki.com/Glancing_blow *
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/06f5bb3 06f5bb3 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Enrage Armor. Thanks to Salja
  100.0% src/game/
 
-bq. cala : Spell id and armor reduction values are correct (see * "rage generation - druid subsection":http://www.wowwiki.com/Rage *). Not sure about the aura id. However, Zakarumite stated that this spell is already in dbc and don't need to be done in core. I'll test it.
+bq. [TEST] cala : Spell id and armor reduction values are correct (see * "rage generation - druid subsection":http://www.wowwiki.com/Rage *). Not sure about the aura id. However, Zakarumite stated that this spell is already in dbc and don't need to be done in core. I'll test it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/d09c299 d09c299 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Shaman Spell Rockbiter Weapon. Patch by Zataron, Thanks Salja
@@ -161,32 +163,32 @@ bq. [REMOVE] cala : Even after this commit, I got issues from users saying this 
 * "zero":http://github.com/mangos-zero/server/commit/6cffeff 6cffeff * Cala Haryon (committer Cala Haryon)<pre><code>Fix Sheeped/Feared Targets Bugging. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. cala : With all the recent backports from TBC to classic related to similar issues, I'm note sure this one is still needed. I will also test it.
+bq. [TEST] cala : With all the recent backports from TBC to classic related to similar issues, I'm note sure this one is still needed. I will also test it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/65baeed 65baeed * Cala Haryon (committer Cala Haryon)<pre><code>Lower Stealth Detection of Creatures. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. cala : I will also test if this is still needed but I doubt it.
+bq. [TEST] cala : I will also test if this is still needed but I doubt it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/22d7054 22d7054 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Aggro issues of Npc Summons. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. cala : With all the recents TBC backports about pets, this one should no longer be needed.
+bq. [TEST] cala : With all the recents TBC backports about pets, this one should no longer be needed.
 stfx: backports have probably nothing to do with it
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/f7debc1 f7debc1 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Attackpower in Cat and Bear Form. Patch by Zataron & Salja
  100.0% src/game/
 
-bq. [REMOVE] cala: Core currently use TBC values for druid AP (see * "Attack Power as of April 18th 2008":http://www.wowwiki.com/Attack_power?diff=1317844&oldid=1308858 *). However, I'm unable to find if there were different in classic. I guess so as feral druids got a big "up" in TBC but without correct 1.12 values, we should trash this commit and but put a note in StatSystem.cpp stating these values need to be confirmed.
+bq. [REMOVE] cala: Core currently use TBC values for druid AP (see * "Attack Power as of April 18th 2008":http://www.wowwiki.com/Attack_power?diff=1317844&oldid=1308858 *). However, I'm unable to find if they were different in classic. I guess so as feral druids got a big "up" in TBC but without correct 1.12 values, we should trash this commit and but put a note in StatSystem.cpp stating these values need to be confirmed.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e45f908 e45f908 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Beastslayer Damage Bonus. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. cala : Note sure this one is really needed. Silly me. I will test it.
+bq. [TEST] cala : Note sure this one is really needed. Silly me. I will test it.
 
 </code></pre>
 FILE LAST UPDATED BASED ON... "zero":http://github.com/mangos-zero/server/commit/9293a6d 9293a6d * TheLuda (committer TheLuda)
