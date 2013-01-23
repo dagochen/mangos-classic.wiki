@@ -110,35 +110,49 @@ bq. cala : this one is ok. See * "Mana regenaration":http://www.wowwiki.com/Talk
 * "zero":http://github.com/mangos-zero/server/commit/c041d59 c041d59 * Cala Haryon (committer Cala Haryon)<pre><code>Fix glancing blows formula for zero.
  100.0% src/game/
 
-bq. cala : this on is ok. See * "Glancing blow":http://www.wowwiki.com/Glancing_blow *
+bq. cala : this one is ok. See * "Glancing blow":http://www.wowwiki.com/Glancing_blow *
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/06f5bb3 06f5bb3 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Enrage Armor. Thanks to Salja
  100.0% src/game/
 
+bq. Spell id and armor reduction values are correct (see * "rage generation - druid subsection":http://www.wowwiki.com/Rage *). Not sure about the aura id. However, Zakarumite stated that this spell is already in dbc and don't need to be done in core. I'll test it.
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/d09c299 d09c299 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Shaman Spell Rockbiter Weapon. Patch by Zataron, Thanks Salja
  100.0% src/game/
+
+bq. Even after this commit, I got issues from users saying this still not work as intented. Maybe we should trash this commit and fix the spell anew by opening an issue.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/6cffeff 6cffeff * Cala Haryon (committer Cala Haryon)<pre><code>Fix Sheeped/Feared Targets Bugging. Thanks Zataron & Salja
  100.0% src/game/
 
+bq. With all the recent backports from TBC to classic related to similar issues, I'm note sure this one is still needed. I will also test it.
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/65baeed 65baeed * Cala Haryon (committer Cala Haryon)<pre><code>Lower Stealth Detection of Creatures. Thanks Zataron & Salja
  100.0% src/game/
+
+bq. I will also test if this is still needed but I doubt it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/22d7054 22d7054 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Aggro issues of Npc Summons. Thanks Zataron & Salja
  100.0% src/game/
 
+bq. With all the recents TBC backports about pets, this one should no longer be needed.
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/f7debc1 f7debc1 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Attackpower in Cat and Bear Form. Patch by Zataron & Salja
  100.0% src/game/
 
+bq. Core currently use TBC values for druid AP (see * "Attack Power as of April 18th 2008":http://www.wowwiki.com/Attack_power?diff=1317844&oldid=1308858 *). However, I'm unable to find if there were different in classic. I guess so as feral druids got a big "up" in TBC but without correct 1.12 values, we should trash this commit and but put a note in StatSystem.cpp stating these values need to be confirmed.
+
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e45f908 e45f908 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Beastslayer Damage Bonus. Thanks Zataron & Salja
  100.0% src/game/
+
+bq. Note sure this one is really needed. Silly me. I will test it.
 
 </code></pre>
 FILE LAST UPDATED BASED ON... "zero":http://github.com/mangos-zero/server/commit/9293a6d 9293a6d * TheLuda (committer TheLuda)
