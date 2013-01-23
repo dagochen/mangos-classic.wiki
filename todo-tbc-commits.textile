@@ -52,7 +52,7 @@ End of transporter commits
 
 ***
 
-Xfurry: Disengage commits - not sure if apply to classic
+bq. Xfurry: Disengage commits - not sure if apply to classic
 
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/55d1fb6: 55d1fb6 * Den (committer Xfurry)<pre><code>[s1768] Fix Spell::CheckCast for Disengage
   82.3% src/game/
@@ -64,16 +64,17 @@ Xfurry: Disengage commits - not sure if apply to classic
    9.9% src/shared/
 </code></pre>
 
-End of disengage commits
-
-***
-
-</code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/254f1a0: 254f1a0 * Schmoozerd (committer Xfurry)<pre><code>[s1828] Use SpellFocus check for all Spells
   84.3% src/game/
   15.6% src/shared/
 
 bq. stfx: On 1.12 I am pretty sure that SMSG_PET_CAST_FAILED doesnt have the added cast_count but then again neither has SMSG_CAST_FAILED. Maybe those two cant use the same structure on 1.12 as its done on master/tbc.
+
+</code></pre>
+
+End of disengage commits
+
+***
 
 </code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/df00f2d: df00f2d * Den (committer Xfurry)<pre><code>[s1829] Don't calculate fall damage while a player is on an elevator
