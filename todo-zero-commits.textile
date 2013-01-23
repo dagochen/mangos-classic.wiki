@@ -21,7 +21,7 @@ bq. cala : Surprising one. I will also test it.
 * "zero":http://github.com/mangos-zero/server/commit/1fa35f3 1fa35f3 * TheLuda (committer TheLuda)<pre><code>Use the internal rank number for battleground statistics.
  100.0% src/game/
 
-bq. cala : Don't see the purpose of this one. Is it still relevant after all the fixes made on TBC/WotLK and backported?
+bq. [REMOVE] cala : Don't see the purpose of this one. Is it still relevant after all the fixes made on TBC/WotLK and backported?
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
@@ -36,7 +36,7 @@ cala : tested take ammo and found issue on current revision: ammo are not taken 
   92.7% src/game/
    7.2% src/shared/
 
-bq. cala: this one is wrong. According to * "Diminishing return":http://www.wowwiki.com/Diminishing_returns * and * "Patch 1.4":http://www.wowwiki.com/Patch_1.4.0 * diminishing return does not reduce spell duration to 15 sec, instead When a spell with diminishing returns is used against a target in PvP, the first effect has full duration. On the second use of the same category of spell (e.g. slowing), that spell's duration is reduced by 50%. On the third use, the duration is reduced by 75%. On the fourth attempt, the target becomes immune to the spell. Spells must be used on the same target within 15 seconds of the *end* of the duration in order to be diminished. 
+bq. [REMOVE] cala: this one is wrong. According to * "Diminishing return":http://www.wowwiki.com/Diminishing_returns * and * "Patch 1.4":http://www.wowwiki.com/Patch_1.4.0 * diminishing return does not reduce spell duration to 15 sec, instead When a spell with diminishing returns is used against a target in PvP, the first effect has full duration. On the second use of the same category of spell (e.g. slowing), that spell's duration is reduced by 50%. On the third use, the duration is reduced by 75%. On the fourth attempt, the target becomes immune to the spell. Spells must be used on the same target within 15 seconds of the *end* of the duration in order to be diminished. 
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/4d68c37 4d68c37 * Salja (committer Salja)<pre><code>[z1798] Combustion (remove main aura) and (remove triggered aura stack) by Unlern Talents.
@@ -66,7 +66,7 @@ bq. cala : this one and the previous one are correct. In their current state, mo
   96.3% src/game/
    3.6% src/shared/
 
-bq. cala : should be trashed: this basically revert commit e829694 which was indeed wrong.
+bq. [REMOVE] cala : should be trashed: this basically revert commit e829694 which was indeed wrong.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/205862d 205862d * Salja (committer Sidsukana)<pre><code>[z1803] Fix Nightfall with changes. Thx Salja.
@@ -102,7 +102,7 @@ bq. cala : Seems ok but need to be tested. I'll do it.
   18.4% sql/
   30.2% src/shared/
 
-bq. cala : This one is OK but this is only for DB. No need to backport to core. I'll put it into DB if not already there.
+bq. [REMOVE] cala : This one is OK but this is only for DB. No need to backport to core. I'll put it into DB if not already there.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/a623e41 a623e41 * Sidsukana (committer Sidsukana)<pre><code>[z1808] Fix talent Heart of the Wild. Actually for 1.12.x.
@@ -126,7 +126,7 @@ bq. cala : need to be tested. I'll do it.
   23.9% sql/
   35.8% src/shared/
 
-bq. cala : Can be trashed: DB only update and already handled by previous commit.
+bq. [REMOVE] cala : Can be trashed: DB only update and already handled by previous commit.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/f026561 f026561 * Cala Haryon (committer Cala Haryon)<pre><code>Modify the mana regeneration rate to be correct for 1.12 and below.
@@ -150,7 +150,7 @@ bq. cala : Spell id and armor reduction values are correct (see * "rage generati
 * "zero":http://github.com/mangos-zero/server/commit/d09c299 d09c299 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Shaman Spell Rockbiter Weapon. Patch by Zataron, Thanks Salja
  100.0% src/game/
 
-bq. cala : Even after this commit, I got issues from users saying this still not work as intented. Maybe we should trash this commit and fix the spell anew by opening an issue.
+bq. [REMOVE] cala : Even after this commit, I got issues from users saying this still not work as intented. Maybe we should trash this commit and fix the spell anew by opening an issue.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/6cffeff 6cffeff * Cala Haryon (committer Cala Haryon)<pre><code>Fix Sheeped/Feared Targets Bugging. Thanks Zataron & Salja
@@ -174,7 +174,7 @@ bq. cala : With all the recents TBC backports about pets, this one should no lon
 * "zero":http://github.com/mangos-zero/server/commit/f7debc1 f7debc1 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Attackpower in Cat and Bear Form. Patch by Zataron & Salja
  100.0% src/game/
 
-bq. cala: Core currently use TBC values for druid AP (see * "Attack Power as of April 18th 2008":http://www.wowwiki.com/Attack_power?diff=1317844&oldid=1308858 *). However, I'm unable to find if there were different in classic. I guess so as feral druids got a big "up" in TBC but without correct 1.12 values, we should trash this commit and but put a note in StatSystem.cpp stating these values need to be confirmed.
+bq. [REMOVE] cala: Core currently use TBC values for druid AP (see * "Attack Power as of April 18th 2008":http://www.wowwiki.com/Attack_power?diff=1317844&oldid=1308858 *). However, I'm unable to find if there were different in classic. I guess so as feral druids got a big "up" in TBC but without correct 1.12 values, we should trash this commit and but put a note in StatSystem.cpp stating these values need to be confirmed.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e45f908 e45f908 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Beastslayer Damage Bonus. Thanks Zataron & Salja
