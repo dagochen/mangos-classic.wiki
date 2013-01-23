@@ -15,13 +15,13 @@ bq. stfx: Correct fix, but shouldnt Deep Wounds code be in UnitAuraProcHandler.c
   95.8% src/game/
    4.1% src/shared/
 
-bq. Surprising one. I will also test it.
+bq. cala : Surprising one. I will also test it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/1fa35f3 1fa35f3 * TheLuda (committer TheLuda)<pre><code>Use the internal rank number for battleground statistics.
  100.0% src/game/
 
-.bq Don't see the purpose of this one. Is it still relevant after all the fixes made on TBC/WotLK and backported?
+bq. cala : Don't see the purpose of this one. Is it still relevant after all the fixes made on TBC/WotLK and backported?
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
@@ -43,7 +43,7 @@ bq. cala: this one is wrong. According to * "Diminishing return":http://www.woww
   91.2% src/game/
    8.7% src/shared/
 
-bq. Don't sure this is needed. Will test it.
+bq. cala : Don't sure this is needed. Will test it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/b7a8540 b7a8540 * Sidsukana (committer Sidsukana)<pre><code>[z1799] Remove extra mods code.
