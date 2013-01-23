@@ -77,66 +77,6 @@ End of disengage commits
 ***
 
 </code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/df00f2d: df00f2d * Den (committer Xfurry)<pre><code>[s1829] Don't calculate fall damage while a player is on an elevator
-  74.3% src/game/
-  25.6% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/0588b41: 0588b41 * Schmoozerd (committer Xfurry)<pre><code>[s1830] Fix initialisation for far away GOs
-  94.2% src/game/
-   5.7% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/7cb5f78: 7cb5f78 * rsa (committer Xfurry)<pre><code>[s1831] Fix and improve last commit
-  88.8% src/game/
-  11.1% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/466c4d0: 466c4d0 * Schmoozerd (committer Xfurry)<pre><code>[s1832] Let summoned traps trigger when there is any unfriendly unit nearby
-  94.5% src/game/
-   5.4% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/b95949c: b95949c * Schmoozerd (committer Xfurry)<pre><code>[s1833] Add support to toggle UNIT_FLAGS with TemporaryFaction changes
-  97.2% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/bae904c: bae904c * Schmoozerd (committer Xfurry)<pre><code>Update script_commands.txt documentation file. Thx to Grz3s for reminding
- 100.0% doc/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/2f8246a: 2f8246a * Schmoozerd (committer Xfurry)<pre><code>[s1834] Fixup DBScriptEngine Doc file. Thx to NeatElves for pointing
-  95.2% doc/
-   4.7% src/shared/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/caaaafd: caaaafd * Schmoozerd (committer Xfurry)<pre><code>[s1835] Add new SCRIPT_COMMAND_TERMINATE_SCRIPT (31) command to DBScriptsEngine
-   7.5% doc/
-  91.4% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/127378d: 127378d * Schmoozerd (committer Xfurry)<pre><code>[s1836] DBScriptsEngine - Prevent multi execution for same scripts for most cases
-  98.1% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a1b6874: a1b6874 * Schmoozerd (committer Xfurry)<pre><code>[s1837] Add possibility to toggle WaypointMovement WaitTimer
-  12.5% doc/
-  85.3% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/7097da4: 7097da4 * Schmoozerd (committer Xfurry)<pre><code>Fix possible glitch in recent commit. Thx to Grz3s for pointing
- 100.0% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/a158916: a158916 * Schmoozerd (committer Xfurry)<pre><code>[s1838] Add support to pause Waypoint Movement
-   5.9% doc/
-  92.0% src/game/
-
-</code></pre>
-* "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/98972e6: 98972e6 * Schmoozerd (committer Xfurry)<pre><code>[s1839] Let traps trigger when any unfriendly is nearby
-  97.5% src/game/
-
-</code></pre>
 * "tbc(cleaned)":http://github.com/cmangos/mangos-tbc/commit/ab78737: ab78737 * Schmoozerd (committer Xfurry)<pre><code>[s1840] Unify Received opcode messages
    4.0% src/game/BattleGround/
   92.6% src/game/
