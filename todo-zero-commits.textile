@@ -23,7 +23,7 @@ bq. [TEST] cala : Surprising one. I will also test it.
 
 bq. cala : Don't see the purpose of this one. Is it still relevant after all the fixes made on TBC/WotLK and backported?
 stfx: backports have probably nothing to do with all of the commits here. Really not sure what this should have fixed
-cala: then maybe we should follow the wise rule "it it is broken, don't fix it?"
+cala: then maybe we should follow the wise rule "it it is not broken, don't fix it?"
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
