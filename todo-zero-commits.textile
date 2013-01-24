@@ -4,6 +4,14 @@ cala : commented some of the commits.
 ***
 
 </code></pre>
+* "zero":http://github.com/mangos-zero/server/commit/7746ed3 7746ed3 * Sidsukana (committer Sidsukana)<pre><code>[z1770] Fix spell Deep Wounds
+  80.8% src/game/
+  19.1% src/shared/
+
+bq. stfx: Correct fix, but shouldnt Deep Wounds code be in UnitAuraProcHandler.cpp as it is on master/tbc?
+Xfurry: good question. The code is in both places. I'll check DBC to see which one should be dropped.
+
+</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/5a5169b 5a5169b * Sidsukana (committer Sidsukana)<pre><code>[z1774] Fix speed modifiers for spells Permafrost, Improved Curse of Exhaustion, Camouflage, Pathfinding, Amplify Curse, Cheetah Sprint.
   95.8% src/game/
    4.1% src/shared/
@@ -54,15 +62,17 @@ bq. [TEST] cala : not sure about this one. Will test.
   66.8% src/game/
   33.1% src/shared/
 
-bq. [TEST] cala : I guess thi is no longer usefull with all the recent TBC backports. Will test it.
+bq. [REMOVE?] cala : I guess thi is no longer usefull with all the recent TBC backports. Will test it.
 stfx: it might very well be useful as backports have nothing to do with it.
+cala : tested on z2194 and was not able to see any issue: ignoring is working as intended and without kicking anyone.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/482ca12 482ca12 * Sidsukana (committer Sidsukana)<pre><code>[z1805] Fix Improved Sprint.
   76.2% src/game/
   23.7% src/shared/
 
-bq. [TEST] cala : This one looks ok but I will test it because I'm surprised it is not fixed in TBC also.
+bq. [OK] cala : This one looks ok but I will test it because I'm surprised it is not fixed in TBC also.
+On z2194, improved sprint is indeed broken (not working and breaking sprint along). This commit fixes it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/e0a0426 e0a0426 * Sidsukana (committer Sidsukana)<pre><code>[z1806] Fix HP change in bear forms.
