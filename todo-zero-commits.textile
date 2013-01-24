@@ -18,14 +18,6 @@ bq. stfx: Correct fix, but shouldnt Deep Wounds code be in UnitAuraProcHandler.c
 bq. [TEST] cala : Surprising one. I will also test it.
 
 </code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/1fa35f3 1fa35f3 * TheLuda (committer TheLuda)<pre><code>Use the internal rank number for battleground statistics.
- 100.0% src/game/
-
-bq. cala : Don't see the purpose of this one. Is it still relevant after all the fixes made on TBC/WotLK and backported?
-stfx: backports have probably nothing to do with all of the commits here. Really not sure what this should have fixed
-cala: then maybe we should follow the wise rule "it it is not broken, don't fix it?"
-
-</code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
   97.4% src/game/
 
@@ -33,13 +25,6 @@ bq. [TEST] stfx: not sure whats this about, should theoretically also apply to T
 cala : tested take ammo and found issue on current revision: ammo are not taken for all spells
 (ex: 'arcane shot' does not take ammo but 'serpent sting' does). However, if no ammo in inventory no ranged spell can be casted, even those like 'arcane shot' that do not take ammo (though probably should take). I'll try to test this commit.
 stfx: was this behavior ever changed? it should be tested/fixed on tbc also if needed
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/e829694 e829694 * Sidsukana (committer Sidsukana)<pre><code>[z1796] Return diminishing to core. Limit duration in pre-BC was 15 sec.
-  92.7% src/game/
-   7.2% src/shared/
-
-bq. [REMOVE] cala: this one is wrong. According to * "Diminishing return":http://www.wowwiki.com/Diminishing_returns * and * "Patch 1.4":http://www.wowwiki.com/Patch_1.4.0 * diminishing return does not reduce spell duration to 15 sec, instead When a spell with diminishing returns is used against a target in PvP, the first effect has full duration. On the second use of the same category of spell (e.g. slowing), that spell's duration is reduced by 50%. On the third use, the duration is reduced by 75%. On the fourth attempt, the target becomes immune to the spell. Spells must be used on the same target within 15 seconds of the *end* of the duration in order to be diminished. 
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/4d68c37 4d68c37 * Salja (committer Salja)<pre><code>[z1798] Combustion (remove main aura) and (remove triggered aura stack) by Unlern Talents.
@@ -63,13 +48,6 @@ bq. cala : see commit below
   18.7% win/VC90/
 
 bq. cala : this one and the previous one are correct. In their current state, mods are needed for two purposes: TBC PvP diminishing returns (no need for classic) and modifying a paladin spell. This last one is moved into core by previous commit. So removing mods is safe but not mandatory.
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/533c601 533c601 * Sidsukana (committer Sidsukana)<pre><code>Rever [z1801]
-  96.3% src/game/
-   3.6% src/shared/
-
-bq. [REMOVE] cala : should be trashed: this basically revert commit e829694 which was indeed wrong.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/205862d 205862d * Salja (committer Sidsukana)<pre><code>[z1803] Fix Nightfall with changes. Thx Salja.
@@ -152,12 +130,6 @@ bq. [OK] cala : this one is ok. See * "Glancing blow":http://www.wowwiki.com/Gla
  100.0% src/game/
 
 bq. [TEST] cala : Spell id and armor reduction values are correct (see * "rage generation - druid subsection":http://www.wowwiki.com/Rage *). Not sure about the aura id. However, Zakarumite stated that this spell is already in dbc and don't need to be done in core. I'll test it.
-
-</code></pre>
-* "zero":http://github.com/mangos-zero/server/commit/d09c299 d09c299 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Shaman Spell Rockbiter Weapon. Patch by Zataron, Thanks Salja
- 100.0% src/game/
-
-bq. [REMOVE] cala : Even after this commit, I got issues from users saying this still not work as intented. Maybe we should trash this commit and fix the spell anew by opening an issue.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/6cffeff 6cffeff * Cala Haryon (committer Cala Haryon)<pre><code>Fix Sheeped/Feared Targets Bugging. Thanks Zataron & Salja
