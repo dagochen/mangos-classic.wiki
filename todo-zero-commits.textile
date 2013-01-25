@@ -88,9 +88,9 @@ On z2194, shapeshifting into bear form, druids do not keep the same percentage o
   18.4% sql/
   30.2% src/shared/
 
-bq. [REMOVE] cala : This one is OK but this is only for DB. No need to backport to core. I'll put it into DB if not already there.
+bq. [OK] cala : This one is OK but this is only for DB. No need to backport to core. I'll put it into DB if not already there.
 stfx: There are some tables which are managed by mangos and not the database providers. this one is one of them.
-cala : tested on z2194 (and mangos-zero DB), this spell is already flagged as intented. This commit can be trashed.
+cala : tested on z2194 (and mangos-zero DB), this spell is already flagged as intented. This commit should be applied nonetheless to keep track of the fix.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/a623e41 a623e41 * Sidsukana (committer Sidsukana)<pre><code>[z1808] Fix talent Heart of the Wild. Actually for 1.12.x.
