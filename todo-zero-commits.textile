@@ -32,7 +32,7 @@ stfx: was this behavior ever changed? it should be tested/fixed on tbc also if n
   91.2% src/game/
    8.7% src/shared/
 
-bq. [TEST] cala : Don't sure this is needed. Will test it.
+bq. [OK] cala : Tested on z2040, without this fix it is possible to take advantage of the unlearn mechanics to use combustion aura even after unlearning the talent. This commit fixes it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/b7a8540 b7a8540 * Sidsukana (committer Sidsukana)<pre><code>[z1799] Remove extra mods code.
