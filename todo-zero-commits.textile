@@ -122,7 +122,7 @@ cala: I did not know, my apologies :) . Yet this SQL query is already done in ab
 * "zero":http://github.com/mangos-zero/server/commit/f026561 f026561 * Cala Haryon (committer Cala Haryon)<pre><code>Modify the mana regeneration rate to be correct for 1.12 and below.
  100.0% src/game/
 
-bq. [OK?] cala : this one is only half correct. The mana regen should occur every 2 sec See * "Mana regenaration":http://www.wowwiki.com/Talk:Mana_regeneration *, so the part fixed by this commit is correct. However, the mana regen formula was not the same for all spell casters in 1.12, it was uniformed in 2.4. I will propose a fix later to this issue. In the meantime, I advice to still apply this commit, at least it will prevent casters from gaining mana twice faster than expected
+bq. [OK?] cala : this one is only half correct. The mana regen should occur every 2 sec See * "Mana regenaration":http://www.wowwiki.com/Talk:Mana_regeneration *, so the part fixed by this commit is correct. However, the mana regen formula was not the same for all spell casters in 1.12, it was uniformed in 2.4. I will propose a fix later to this issue and document it. In the meantime, I advice to still apply this commit, at least it will prevent casters from gaining mana twice faster than expected
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c041d59 c041d59 * Cala Haryon (committer Cala Haryon)<pre><code>Fix glancing blows formula for zero.
