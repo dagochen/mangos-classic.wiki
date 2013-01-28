@@ -97,7 +97,7 @@ cala : tested on z2194 (and mangos-zero DB), this spell is already flagged as in
   66.2% src/game/
   33.7% src/shared/
 
-bq. [TEST] cala : this one should be ok. Heart of the Wild modifier for cat form were not cut by half before WotLK. Thus, this should also apply to TBC. I will test it nonetheless.
+bq. [OK] cala : this one is ok. Heart of the Wild modifier for cat form were not cut by half before WotLK. Thus, this should also apply to TBC..
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/b2d8643 b2d8643 * Sidsukana (committer Sidsukana)<pre><code>[z1809] Fix item 23197.
