@@ -134,7 +134,7 @@ bq. [OK] cala : this one is ok. See * "Glancing blow":http://www.wowwiki.com/Gla
 * "zero":http://github.com/mangos-zero/server/commit/06f5bb3 06f5bb3 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Enrage Armor. Thanks to Salja
  100.0% src/game/
 
-bq. [TEST] cala : Spell id and armor reduction values are correct (see * "rage generation - druid subsection":http://www.wowwiki.com/Rage *). Not sure about the aura id. However, Zakarumite stated that this spell is already in dbc and don't need to be done in core. I'll test it.
+bq. [REMOVE] cala : Spell id and armor reduction values are correct (see * "rage generation - druid subsection":http://www.wowwiki.com/Rage *). Not sure about the aura id. However, Zakarumite stated that this spell is already in dbc and don't need to be done in core. I'll test it. Spell does the same with and without the commit. However, armor reduction is indeed an issue as it is not reduced when casting Druid Enrage.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/6cffeff 6cffeff * Cala Haryon (committer Cala Haryon)<pre><code>Fix Sheeped/Feared Targets Bugging. Thanks Zataron & Salja
