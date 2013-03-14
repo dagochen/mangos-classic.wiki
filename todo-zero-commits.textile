@@ -22,10 +22,11 @@ bq. [TEST] cala : Surprising one. I will also test it.
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
   97.4% src/game/
 
-bq. [TEST] stfx: not sure whats this about, should theoretically also apply to TBC but never heard of an issue there
+bq. [TBC] stfx: not sure whats this about, should theoretically also apply to TBC but never heard of an issue there
 cala : tested take ammo and found issue on current revision: ammo are not taken for all spells
 (ex: 'arcane shot' does not take ammo but 'serpent sting' does). However, if no ammo in inventory no ranged spell can be casted, even those like 'arcane shot' that do not take ammo (though probably should take). I'll try to test this commit.
 stfx: was this behavior ever changed? it should be tested/fixed on tbc also if needed
+cala (march 13-13): this fix do allow all spell to take ammo. It should be applied to TBC also.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/4d68c37 4d68c37 * Salja (committer Salja)<pre><code>[z1798] Combustion (remove main aura) and (remove triggered aura stack) by Unlern Talents.
