@@ -17,6 +17,7 @@ Xfurry: good question. The code is in both places. I'll check DBC to see which o
    4.1% src/shared/
 
 bq. [TEST] cala : Surprising one. I will also test it.
+cala (March 13-13) : Commit tested. I don't see difference with and without it. Don't know what to do.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c653a66 c653a66 * Sidsukana (committer Sidsukana)<pre><code>[z1795] Fix take ammo for most ranged spells.
