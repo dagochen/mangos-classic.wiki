@@ -108,7 +108,7 @@ bq. [OK] cala : this one is ok. Heart of the Wild modifier for cat form were not
   29.3% src/game/
   24.8% src/shared/
 
-bq. [TEST] cala : need to be tested. I'll do it.
+bq. [OK] cala : Without this commit, druids with item 23197 deals to much damage with moonfire spells. This commit fixes this.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/621a2de 621a2de * Sidsukana (committer TheLuda)<pre><code>[z1824] Fix item 23197.
@@ -116,7 +116,7 @@ bq. [TEST] cala : need to be tested. I'll do it.
   23.9% sql/
   35.8% src/shared/
 
-bq. cala : Can be trashed: DB only update and already handled by previous commit.
+bq. [REMOVE] cala : Can be trashed: DB only update and already handled by previous commit.
 stfx: There are some tables which are managed by mangos and not the database providers. this one is one of them.
 cala: I did not know, my apologies :) . Yet this SQL query is already done in above commit b2d8643 and the sole result of this commit would be to alter db_version. This is why I advice to remove it.
 
