@@ -57,7 +57,7 @@ bq. cala : this one and the previous one are correct. In their current state, mo
   88.3% src/game/
   11.6% src/shared/
 
-bq. [TEST] cala : not sure about this one. Will test.
+bq. [OK] cala : Nightfall never trigger without this commit. It triggers normally with it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/7962b72 7962b72 * Sidsukana (committer Sidsukana)<pre><code>[z1804] Fix CMSG_CHAT_IGNORED. Also fixed kick players if ignored player writing to them.
