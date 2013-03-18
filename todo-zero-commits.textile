@@ -27,7 +27,7 @@ bq. [TBC] stfx: not sure whats this about, should theoretically also apply to TB
 cala : tested take ammo and found issue on current revision: ammo are not taken for all spells
 (ex: 'arcane shot' does not take ammo but 'serpent sting' does). However, if no ammo in inventory no ranged spell can be casted, even those like 'arcane shot' that do not take ammo (though probably should take). I'll try to test this commit.
 stfx: was this behavior ever changed? it should be tested/fixed on tbc also if needed
-cala (march 13-13): this fix do allow all spell to take ammo. It should be applied to TBC also.
+cala (march 13-13): this fix does allow all spells to take ammo. It should be applied to TBC firsthand, then backported to classic.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/4d68c37 4d68c37 * Salja (committer Salja)<pre><code>[z1798] Combustion (remove main aura) and (remove triggered aura stack) by Unlern Talents.
@@ -64,7 +64,7 @@ bq. [OK] cala : Nightfall never trigger without this commit. It triggers normall
   66.8% src/game/
   33.1% src/shared/
 
-bq. [REMOVE?] cala : I guess thi is no longer usefull with all the recent TBC backports. Will test it.
+bq. [REMOVE] cala : I guess thi is no longer usefull with all the recent TBC backports. Will test it.
 stfx: it might very well be useful as backports have nothing to do with it.
 cala : tested on z2194 and was not able to see any issue: ignoring is working as intended and without kicking anyone.
 
@@ -124,7 +124,7 @@ cala: I did not know, my apologies :) . Yet this SQL query is already done in ab
 * "zero":http://github.com/mangos-zero/server/commit/f026561 f026561 * Cala Haryon (committer Cala Haryon)<pre><code>Modify the mana regeneration rate to be correct for 1.12 and below.
  100.0% src/game/
 
-bq. [OK?] cala : this one is only half correct. The mana regen should occur every 2 sec See * "Mana regenaration":http://www.wowwiki.com/Talk:Mana_regeneration *, so the part fixed by this commit is correct. However, the mana regen formula was not the same for all spell casters in 1.12, it was uniformed in 2.4. I will propose a fix later to this issue and document it. In the meantime, I advice to still apply this commit, at least it will prevent casters from gaining mana twice faster than expected
+bq. [OK] cala : this one is only half correct. The mana regen should occur every 2 sec See * "Mana regenaration":http://www.wowwiki.com/Talk:Mana_regeneration *, so the part fixed by this commit is correct. However, the mana regen formula was not the same for all spell casters in 1.12, it was uniformed in 2.4. I will propose a fix later to this issue and document it. In the meantime, I advice to still apply this commit, at least it will prevent casters from gaining mana twice faster than expected
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/c041d59 c041d59 * Cala Haryon (committer Cala Haryon)<pre><code>Fix glancing blows formula for zero.
@@ -149,7 +149,7 @@ bq. [TEST] cala : With all the recent backports from TBC to classic related to s
 * "zero":http://github.com/mangos-zero/server/commit/65baeed 65baeed * Cala Haryon (committer Cala Haryon)<pre><code>Lower Stealth Detection of Creatures. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. [TEST] cala : I will also test if this is still needed but I doubt it.
+bq. [REMOVE] cala : No documentation about this one. Furthermore, the issue should be exactly the same in WotLK and TBC but nothing was reported.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/22d7054 22d7054 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Aggro issues of Npc Summons. Thanks Zataron & Salja
