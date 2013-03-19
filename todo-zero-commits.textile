@@ -157,8 +157,9 @@ bq. [REMOVE] cala : No documentation about this one. Furthermore, the issue shou
 * "zero":http://github.com/mangos-zero/server/commit/22d7054 22d7054 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Aggro issues of Npc Summons. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. [TEST] cala : With all the recents TBC backports about pets, this one should no longer be needed.
+bq. [REMOVE] cala : With all the recents TBC backports about pets, this one should no longer be needed.
 stfx: backports have probably nothing to do with it
+cala (March 19-13): cannot see if there is an issue. So, if it is not broken, don't fix it...
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/f7debc1 f7debc1 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Druid Attackpower in Cat and Bear Form. Patch by Zataron & Salja
