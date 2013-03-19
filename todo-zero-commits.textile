@@ -42,7 +42,7 @@ bq. [OK] cala : Tested on z2040, without this fix it is possible to take advanta
    5.3% src/game/
    6.3% src/mangosd/
 
-bq. cala : see commit below
+bq. [REMOVE] cala : see commit below
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/139075f 139075f * TheLuda (committer TheLuda)<pre><code>[z1800] Remove all remains of TBC spell modifications.
@@ -50,7 +50,7 @@ bq. cala : see commit below
   43.9% win/VC100/
   18.7% win/VC90/
 
-bq. cala : this one and the previous one are correct. In their current state, mods are needed for two purposes: TBC PvP diminishing returns (no need for classic) and modifying a paladin spell. This last one is moved into core by previous commit. So removing mods is safe but not mandatory.
+bq. [REMOVE] cala : this one and the previous one are correct. In their current state, mods are needed for two purposes: TBC PvP diminishing returns (no need for classic) and modifying a paladin spell. This last one is moved into core by previous commit. If it is not broken, don't fix it.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/205862d 205862d * Salja (committer Sidsukana)<pre><code>[z1803] Fix Nightfall with changes. Thx Salja.
