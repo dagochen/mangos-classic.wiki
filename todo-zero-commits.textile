@@ -170,7 +170,7 @@ bq. [REMOVE] cala: Core currently use TBC values for druid AP (see * "Attack Pow
 * "zero":http://github.com/mangos-zero/server/commit/e45f908 e45f908 * Cala Haryon (committer Cala Haryon)<pre><code>Fix Beastslayer Damage Bonus. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. [TEST] cala : Note sure this one is really needed. Silly me. I will test it.
+bq. [OK] cala : Tested: without this commit damages on beasts with a weapon are the same with or without the beastslayer enchantment.
 
 </code></pre>
 FILE LAST UPDATED BASED ON... "zero":http://github.com/mangos-zero/server/commit/9293a6d 9293a6d * TheLuda (committer TheLuda)
