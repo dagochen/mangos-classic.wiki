@@ -144,7 +144,8 @@ On z2194, Spell does the same with and without the commit. However, armor reduct
 * "zero":http://github.com/mangos-zero/server/commit/6cffeff 6cffeff * Cala Haryon (committer Cala Haryon)<pre><code>Fix Sheeped/Feared Targets Bugging. Thanks Zataron & Salja
  100.0% src/game/
 
-bq. [TEST] cala : With all the recent backports from TBC to classic related to similar issues, I'm note sure this one is still needed. I will also test it.
+bq. [REMOVE] cala : With all the recent backports from TBC to classic related to similar issues, I'm note sure this one is still needed. I will also test it.
+cala (March 19-13) : sheeped and feared target behavior is the same with and without this commit.
 
 </code></pre>
 * "zero":http://github.com/mangos-zero/server/commit/65baeed 65baeed * Cala Haryon (committer Cala Haryon)<pre><code>Lower Stealth Detection of Creatures. Thanks Zataron & Salja
