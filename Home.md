@@ -1,8 +1,1 @@
-Welcome to the server wiki!
-
-Imagine some welcoming introductory text here...
-
-## Information for Developers
-
-* [[Client File Formats]]
-* [[Server File Formats]]
+h2. The wiki is moved to "our issues repository":https://github.com/cmangos/issues/wiki
