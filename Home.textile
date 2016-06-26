@@ -1,1 +1,3 @@
 h1. Rebalanced Classic WoW
+
+Ziel dieses Projektes ist es, den alten Classic Content aufzumöbeln, die Klassen neu zu balancen. Dabei soll das Ungleichgewicht, welches damals vorherrschte, durch eine Überarbeitung der Klassen, Items, Sets und Bosse beseitigt werden.
